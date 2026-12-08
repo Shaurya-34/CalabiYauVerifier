@@ -12,7 +12,7 @@ import pandas as pd
 from . import equations as eq
 from .model import FLUX_NAMES, RESULTS, SUSY_CUT, X_NAMES, load_dataset
 from .newton import condition_number, newton
-from .susy_diagnostics import SUSPECT_F2
+from .susy_diagnostics import SUSPECT_F2, SUSPECT_G
 
 SEED = 1
 N_RANDOM = 1000
@@ -21,15 +21,22 @@ GRAD_LIMIT = 0.1  # the scan's acceptance threshold on |dV/dx_i|
 
 
 def sample_rows(stored):
-    """The random group and the suspect group; a row may be in both."""
+    """The groups; a row may be in several.
+
+    suspect:   F2 > 1
+    suspect_G: F2 > 1 or G > 1, so it contains suspect
+    """
     rng = np.random.default_rng(SEED)
-    random = rng.choice(np.flatnonzero(stored < SUSY_CUT), N_RANDOM, replace=False)
-    diagnostics = pd.read_parquet(RESULTS / "susy_diagnostics.parquet")
-    suspect = diagnostics.row[diagnostics.F2 > SUSPECT_F2].to_numpy()
+    d = pd.read_parquet(RESULTS / "susy_diagnostics.parquet")
+    groups = {
+        "random": rng.choice(np.flatnonzero(stored < SUSY_CUT), N_RANDOM, replace=False),
+        "suspect": d.row[d.F2 > SUSPECT_F2].to_numpy(),
+        "suspect_G": d.row[(d.F2 > SUSPECT_F2) | (d.G > SUSPECT_G)].to_numpy(),
+    }
     return pd.DataFrame(
         {
-            "row": np.concatenate([random, suspect]),
-            "group": ["random"] * len(random) + ["suspect"] * len(suspect),
+            "row": np.concatenate(list(groups.values())),
+            "group": [name for name, rows in groups.items() for _ in rows],
         }
     )
 

@@ -14,6 +14,7 @@ from . import equations as eq
 from .model import FLUX_NAMES, RESULTS, SUSY_CUT, X_NAMES, load_dataset
 
 SUSPECT_F2 = 1.0
+SUSPECT_G = 1.0
 ROW_IN_FULL = 2910
 
 
@@ -78,6 +79,11 @@ def main():
           f"   (rest: {(4 * rest.taui**2 < 0.01).mean():.2%})")
     print(f"  suspect rows where |D_tau W|^2 is over 90% of |F|^2: "
           f"{(suspect.DtauW2 > 0.9 * suspect.F2).sum()}")
+    print("\nRows by G")
+    for t in (0.1, SUSPECT_G, 100):
+        print(f"  G > {t:g}: {(d.G > t).sum()}   of which F2 <= 1: "
+              f"{((d.G > t) & (d.F2 <= SUSPECT_F2)).sum()}")
+    print(f"  F2 > 1 or G > 1: {((d.F2 > SUSPECT_F2) | (d.G > SUSPECT_G)).sum()}")
     print("\n  the F2>100 rows:")
     print(d[d.F2 > 100].sort_values("F2").to_string(index=False, float_format=lambda v: f"{v:.3g}"))
 

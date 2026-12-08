@@ -1,0 +1,23 @@
+All 1296633 rows, float64 V against FunctionValue
+  non-finite 0, relative difference > 1e-6: 0, largest 1.387e-09
+  Re V < 0: 0, largest |Im V / Re V| 8.177e-10
+All rows, float64 gradient
+  non-finite 0, some |dV/dx_i| > 0.1: 0, largest 0.09999972
+All rows, domain
+  Z1i < 1 or Z2i < 1: 0
+  largest |coordinate| > 1e3: 1886, > 1e6: 283
+Symbolic checks at one random rational point
+  |conj(DW) - DbW| 4.1e-171, KZZb symmetric True, KZZb real True, |metric * KZZb - 1| 2.6e-172
+G on the SUSY rows: V/e^K against 4 taui^2 |D_tau W|^2 + DbW K^-1 DW
+  relative difference: median 3.0e-12, largest 1.8e-09
+Extreme rows at 50 and 150 digits
+  row 2910 at 50: V 2.91264929879e-5, |F| 202.177178232
+  row 2910 at 150: V 2.91264929879e-5, |F| 202.177178232
+  row 23542 at 50: V 817.675239714, |F| 6.43246827501e+15
+  row 23542 at 150: V 817.675239714, |F| 6.43246827501e+15
+Saved Newton points re-evaluated at 100 digits: 1350 rows, largest |F| 9.55e-41
+Random converged rows, rank correlation of distance moved with F2 0.59, with G 0.66
+float64 / mpmath / arb at the stored points of 1536 group rows
+  largest float64 relative error: F 5.3e-10, V 1.3e-10
+  mpmath outside the arb ball: 0, side of the SUSY cut disagrees: 0
+  rows with any disagreement (float64 error > 1e-09): 0

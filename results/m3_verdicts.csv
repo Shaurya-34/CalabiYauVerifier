@@ -1,0 +1,1621 @@
+row,group,newton_status,verdict_1e-3,reason_1e-3,verdict_1e-2,reason_1e-2,verdict_1e-1,reason_1e-1,radius,bits,distance_upper
+26191,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006771423722165308
+1145232,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007205933262154188
+685000,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00036255020369534597
+1040037,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0016396048781851002
+927409,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019096725596273495
+1200060,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,9.552718747840842e-05
+197671,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002937316725475192
+329543,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002475766768569245
+4883,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009464963349658043
+1173810,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006388287232506435
+1225767,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00035583100514952976
+646292,random,converged,out of region,Z1i>=1 violated,out of region,Z1i>=1 violated,out of region,Z1i>=1 violated,1e-30,200.0,0.011561366963638013
+1122172,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012694994143885832
+829588,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003460290288460647
+1168934,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007724994582052477
+1276111,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00023883281248842937
+1231771,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010274288443156367
+1115629,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011241697553728447
+470476,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011782453626012605
+970358,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.691223712571415e-05
+690853,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004934398791152977
+131651,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005928411890170325
+214209,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005837729217595285
+450511,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003545944024578037
+1020589,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002371554712145415
+652844,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011173786564019141
+651984,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.684788218650918e-05
+1009978,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0019752366903322714
+25329,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004692397908234537
+11518,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001385008124483701
+1072849,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.762537299555883e-05
+716486,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,9.749064804620255e-05
+482190,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00033816191213042736
+1176991,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019305994762183797
+1244357,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.4501056991082725e-05
+1110717,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007223182611963658
+1291666,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.752799876689985e-05
+8195,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0018697545465829113
+1288667,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016912297407206794
+201606,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006392402794957224
+38281,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.011729971827637322
+103049,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.100753365004393e-05
+1296287,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009783051465738985
+607329,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,1.8390891615295384e-05
+1287327,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.373203410908034e-05
+1258093,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00022036748396644714
+987180,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004873165520892995
+869554,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002619986747353537
+372077,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008399218927760314
+982914,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0029623415497551423
+24933,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006138551675451967
+918357,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011922688787484804
+1236306,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00023693355042570172
+1002772,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000954640660752981
+1236469,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003124747397708155
+621314,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00032242145725471064
+1175732,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007610827536690391
+96284,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004968361624549591
+421998,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00020029178526811018
+879825,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00024274712701663102
+1004638,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008004087965596308
+1244677,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016748874537663507
+659715,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.3310785099337866e-05
+31894,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008436636825076676
+1092,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008695385121343267
+831138,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00022846070246793058
+1288651,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001494775224497339
+8209,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006839923559377629
+652634,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003119729568343448
+12208,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.018870670549917146
+1219575,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.811850997630272e-05
+997475,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010094386379809692
+1275007,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00044160626629270326
+1174036,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013242721163874078
+1287288,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,9.966903607128411e-05
+1240184,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00012324820152643265
+494731,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001736616468941623
+1202254,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.029784096553264e-05
+1103659,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00023282648578003024
+692595,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000988876685884344
+801516,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001783769251176281
+656843,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003868863099846879
+1009293,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0023665703333208754
+114416,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0039379175800222325
+1191429,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,2.3416316920455025e-05
+657376,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0031185615230084366
+1261553,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008509926071280466
+827045,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003065608840694906
+855516,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014958721731649297
+690456,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03154685754697889
+1039846,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005582927872661826
+769812,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008055203161712142
+1216450,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017830553638289285
+1264361,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003902132801414769
+1274872,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.366345340445167e-05
+608148,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007047840512931261
+1246743,random,converged,out of region,Z1i>=1 violated,out of region,Z1i>=1 violated,out of region,Z1i>=1 violated,1e-30,200.0,0.0018909277086943106
+820068,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002222573341444124
+207941,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002253819190956816
+871076,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013677252234266825
+12703,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013131792079377714
+1105289,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00022673937646262006
+372098,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00030883698261877036
+101137,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0019090186052730133
+1274241,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008620791759537102
+1239215,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007102731507972612
+1205786,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00045688662442644923
+1258179,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,2.488136608205085e-05
+1291282,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00045813016985802994
+1289945,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.106780419958666e-05
+648553,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003930073667106559
+18269,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009629643035489137
+12833,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008851911118672786
+932153,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007619373387965892
+33327,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0028652844821568098
+422829,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00021353593068815352
+915231,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005497102242977599
+1272663,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008671170415256784
+964535,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00015920019078156052
+1295357,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011720907261039664
+357713,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025793452588667412
+131919,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009253303166583805
+1201794,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00023061196061081917
+106403,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02057710527619417
+1216838,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00018485056746056562
+688859,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005986874712192035
+1171673,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.232488769047093e-05
+656433,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003105747936694446
+699734,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003769930716535489
+620103,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008536650006816193
+1217132,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005733274258545606
+453315,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000709505768375149
+1266321,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00024986754535559556
+965869,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00048518598389151813
+1078006,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00020104797446315295
+1214232,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,2.4835015689019754e-05
+772798,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00020913143950938417
+603039,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.8271632848989406e-05
+1217097,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006416501217267593
+646400,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.060121632449478e-05
+1090148,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016723144353024964
+362227,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000510875704401487
+1234735,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013127977441458304
+1284940,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00034812558037149724
+642201,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002774098453260288
+120894,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006474745201377205
+1275249,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006090743361187384
+1176698,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014920558494591002
+10201,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007251984715043802
+1269865,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00020533016632784393
+357148,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017526566176082205
+690753,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00018810029956133707
+1185618,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00036824076404498335
+43204,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,9.142624855186014e-05
+1251509,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005085349621947574
+1155921,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002515622675438155
+1243834,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.214503650452748e-05
+1288931,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00018357459801914897
+26274,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006256983034876145
+803514,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000479914969789844
+1277812,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001390906103794441
+1164164,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00030358799166766266
+1276808,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011086478948104144
+364935,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008400013543429311
+9380,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001593885086645426
+133051,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006202804970948993
+1286083,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000336625548591701
+932149,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0019622168497341794
+363748,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.013704212055894565
+372121,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019368881397042475
+1288030,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000667834649511021
+484697,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005053930652513426
+650101,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006808847722941894
+225941,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005487902581478511
+1169003,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011334490856101228
+14681,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00785026257186685
+867103,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005896377234191684
+1276115,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00023332446202414854
+12764,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013598373759584764
+848420,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002911593264035706
+1271901,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006660332030141152
+39879,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01267231204817844
+863745,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001233386338616328
+997229,random,max steps,ruled out within delta,,undecided,"exclusion undecided, 94.2% of the box excluded",undecided,"exclusion undecided, 30.0% of the box excluded",,,
+17862,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017747584232697094
+792962,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007523154131364684
+1231864,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006232332102438014
+8382,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010605104982941303
+1214762,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.514574983571946e-05
+33618,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00207045498255418
+1020084,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0028255737853470314
+530460,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.438359509236092e-05
+195131,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003826406977772133
+1256283,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00036803527858035226
+1088372,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001135552339799128
+1106363,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00028183325587971135
+1098094,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004979295951171353
+1283280,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005006278224793395
+81955,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000585560265504192
+986601,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004945709677850937
+405765,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00034463828137034226
+1231975,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.7661730223119185e-05
+305598,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015232612498396853
+825265,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010657429568007007
+1210339,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011176317478281624
+1075019,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001156284006653562
+792936,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007809458659395478
+1213656,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.76793524501131e-05
+1149120,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019516734135127095
+13690,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002484507038378436
+654752,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00034066161403942567
+659224,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012091301298481304
+1235989,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013902156694228943
+33328,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0030903338377239117
+1116843,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002228861316131101
+1176212,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.7358176143670386e-05
+6208,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014079381144987012
+1012396,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00024286897234011625
+843027,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00012223878757748342
+1136818,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005391224579447985
+767101,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.088026684007083e-05
+645076,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.7364073646267324e-05
+1268787,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.015478420927258752
+1287865,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014957364601323278
+977830,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010978372924493512
+1273232,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.928199607941519e-05
+360984,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004753335892057141
+1282641,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.1010139428046556e-05
+848105,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009430451799703697
+1268026,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00198474012644691
+358208,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019854215894316309
+1270847,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007117113112863586
+1237234,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.23073561773219e-05
+1136789,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002533791962510776
+1156286,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00015897950084229717
+334632,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000827648132100489
+1004450,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007291316682759945
+1101532,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.188344252696307e-05
+1239231,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00042801880880270407
+1176119,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002287511820666038
+8965,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010126656056420652
+1255153,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002776230689331593
+858801,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00023688508966595827
+1137507,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00029328083772493904
+195879,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006321756212527709
+494734,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003152565895414577
+490277,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004705893227435484
+1251081,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003419055999222516
+1228632,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017279351974348642
+1294001,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00023148523766633705
+755723,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006917391939074719
+1185481,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005470326387191808
+326321,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004131640716028802
+1244679,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017385964732068602
+870550,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0067039411494856935
+574280,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003347435764933873
+422192,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006390430623588688
+1267736,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002965694344134745
+1218044,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010774904086388633
+404894,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001665750090217553
+1295314,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011852298561285574
+302258,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013726390573419224
+126891,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001205539606191796
+932267,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00047658307320322006
+1176587,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009792086906593518
+1108089,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001931264730726865
+568447,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009329876821439309
+865278,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014177865967395535
+1259354,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.342055984818693e-05
+1182583,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013959976373407654
+651951,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010578190371999436
+1277338,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00036511618924732687
+1280718,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004128600820689397
+869393,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016291577690835454
+1286724,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000253855764588687
+1290407,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00015164754415048214
+201410,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.013651008264314504
+1274258,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000516925727718874
+941075,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025774083003674425
+1171606,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00042080916682379644
+649689,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014308111215531193
+623526,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00024124563077366508
+641399,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00032455865011848717
+18258,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0032166988943026047
+1158203,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004619238985972586
+375851,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005178203221176111
+200765,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00042812190865914055
+433314,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006910416764779931
+934028,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004898354694508209
+795457,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0062596762219228564
+325644,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013538121936213464
+598920,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005243405971200254
+647657,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014265820563024478
+350667,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001292843799982857
+1287085,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013440809038317255
+1177469,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.75636901655215e-05
+865363,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009365903392333728
+1022055,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.065181926447293e-05
+122170,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006430824000488889
+1219518,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008099501958562384
+1105386,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010198685659510358
+1013449,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001381394578810921
+1276942,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003706179601241484
+784741,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00098975166472761
+1098557,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,9.637928235397914e-05
+970910,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005834688258195951
+114307,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004033848687292189
+866669,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009766479611666734
+1150175,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017257779837643016
+337192,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0031477682443450438
+929742,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003716255262776004
+1259588,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,9.319647457346737e-06
+1274576,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,2.3326915764913103e-05
+1207261,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00025198820950027246
+358116,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01949612049628097
+654232,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016425102091844853
+646434,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003806288432721759
+1281957,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.256677471849438e-05
+1177495,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011145513895525888
+496937,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0038190018614164207
+1115953,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002185867135591019
+1223322,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001752799047417428
+1295738,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006413437847423304
+974659,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014350855638447027
+1081061,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.3307088240443853e-05
+5752,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017882706104494271
+635121,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00032892501236336547
+132507,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005584576832104845
+1278538,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00045100990184670104
+1243567,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009748706634869972
+1252846,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003803347268164066
+649678,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012617652315418209
+1268970,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001114899053444669
+91300,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00030398214756406774
+844868,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013589392635455979
+417091,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010106094028092477
+304704,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007225225836130952
+868010,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002705805548422542
+1253219,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00040112882170691117
+1272170,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011367936295635407
+819796,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008640901195245153
+13630,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001906151778581603
+869494,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008312948274070655
+1236684,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003149557541102489
+361312,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008535945211920872
+37008,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01803039681437817
+1203044,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00033146283957919255
+1206982,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001288903080712748
+1116006,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000776132510222092
+18137,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010517739356559102
+1117203,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002926624023516472
+1015496,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001877716217994645
+1243569,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00045231243617057054
+284467,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015364024692937038
+276326,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.504426727041006e-05
+433348,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013803108823273959
+1042575,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008772479114340861
+562841,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008118457578750318
+1289759,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001084741733915441
+1294170,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008498026157194429
+360898,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001857678173041624
+1020237,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010025541438976151
+3019,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0016559714161015794
+20545,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01114103560528769
+201117,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0031013611193494886
+857302,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010266752918761382
+358281,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0037902163125459153
+1094658,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006107680410648052
+1282393,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001718107661682824
+1013386,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002470747974567618
+310548,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012138982004396039
+1217403,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017185092929602468
+349829,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003099992826377179
+1228104,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00021353183065182837
+1172378,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017802198189270036
+137592,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004130264766275741
+866700,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00027106482247245544
+996899,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016160937151236282
+348939,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002658007657418488
+416583,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010763355590840162
+1238791,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.012831080486722e-05
+783722,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012128936042805902
+565586,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00023594858961297727
+1241295,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00018077846793708213
+802903,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005082403476779694
+401011,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001177581659696383
+116652,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004337336503385942
+405733,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00037893740120352194
+112558,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002517603264684707
+271482,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0022888153747671947
+1211915,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005990922862738323
+652265,random,converged,out of region,Z1i>=1 violated,out of region,Z1i>=1 violated,out of region,Z1i>=1 violated,1e-30,200.0,0.0011790281804919872
+1124776,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00025700345848634514
+1084043,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00037081143179988136
+114954,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000555984106443581
+870721,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012280160123883735
+641608,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010947726123411693
+1287979,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00044926510748465726
+1071830,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004021966083449533
+1275490,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00021236824710579164
+1280692,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016545339247058454
+1238212,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012028930890400705
+766671,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002427890042478186
+467824,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003021395976123667
+1292170,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003693101393782622
+123408,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007585181373315122
+272054,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009783721108750749
+1286542,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002972536506027293
+116971,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0018890601631425265
+327212,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002477775494815342
+651649,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002523966994628327
+1241461,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011987282138032906
+852524,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008329818869393256
+822996,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000661575561368596
+1067816,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00044784861687605993
+612104,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002917861135970913
+165098,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011452658262291353
+1250079,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.643079631951136e-05
+376294,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002827565963575801
+330942,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017204161554023364
+50018,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.883778837828254e-05
+1154401,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0030532828375479945
+1177358,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005173670487818515
+1283004,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00046785949368325806
+266036,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004970959541313091
+748407,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005840294927314377
+1272419,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.942047469452114e-05
+1057509,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010798347321434857
+9471,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002322107500932706
+829603,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005689185596590647
+1097418,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00033938917523211126
+376082,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.598506440687786e-05
+1265857,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0024512643215990255
+1115974,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00028645296788925076
+1172223,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007965912014305674
+1101667,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006152109957972466
+9469,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005832407791768996
+10751,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008969941942264781
+365497,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002142112615046718
+122185,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007104507995527937
+327165,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012371797796498164
+1029507,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007448862590911888
+20779,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010882353208633078
+359586,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0034809074686961913
+682797,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006748258631866599
+1289412,random,max steps,ruled out within delta,,undecided,"exclusion undecided, 93.8% of the box excluded",undecided,"exclusion undecided, 32.9% of the box excluded",,,
+574514,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00036542763213225587
+996687,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006026994608353977
+1292383,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000123656724746308
+1256680,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006760217232139642
+12931,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007182561622469121
+492832,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008743969471786362
+1258258,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003377549725942507
+389015,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011444807801774999
+1178101,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014400350717921442
+843781,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001951158808766235
+961396,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001983156050537459
+1173386,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001081757550795589
+1174322,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00124415980038122
+1094696,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000212406263729684
+1179529,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.845934721695091e-05
+1211875,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011964861028995833
+126488,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001103229957467584
+862931,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013048032858829767
+806387,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013883608202492476
+1287697,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004134990051671398
+1247168,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001673089574037513
+890294,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008423004320621597
+14261,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00228621321748478
+1230476,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003587928453708355
+117925,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02493889219549869
+1114021,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00035065551240092275
+1116546,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.118018179309045e-05
+1163744,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015997350441008856
+1239896,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.86619018815766e-05
+432771,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025816258580018863
+688886,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002154973618505687
+281193,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00034846307456093124
+214468,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003843982006793717
+1117421,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013578848682997357
+1014846,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.121836229430299e-05
+918772,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006257247820082463
+921024,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.423423310404029e-05
+9574,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011020389731202055
+1114519,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00022721677829754707
+574022,random,max steps,ruled out within delta,,undecided,"exclusion undecided, 91.3% of the box excluded",undecided,"exclusion undecided, 36.5% of the box excluded",,,
+1261770,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006245203090299878
+74525,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004107935337757771
+656694,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001210498308505572
+1285814,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001828778677780696
+654359,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019828692912899075
+1088374,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,1.7395386436899748e-05
+18146,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011450412584070135
+18923,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000370409353461025
+1139233,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00046106170971527247
+360095,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.612438400905919e-05
+910654,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.294373343297136e-05
+803883,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002459684539602497
+862968,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.244253178470133e-05
+1003529,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007072421584784144
+204631,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002049752476559371
+10721,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010304508216856065
+870430,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001703062616964716
+208555,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014800399080682475
+137607,random,converged,out of region,Z2i>=1 violated,out of region,Z2i>=1 violated,out of region,Z2i>=1 violated,1e-30,200.0,0.0065319605057134866
+625062,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00029858115959187386
+422033,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006692297380795915
+1282791,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000507884496738229
+1169869,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002866486814279372
+267248,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005054665192273933
+703364,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005611557053026416
+366114,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010740739633105197
+36153,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005666137610138309
+1004303,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,9.251701851252986e-05
+1012156,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00023609225008649557
+10303,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005168910889655214
+304679,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010183692998396118
+1285990,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00015606548060673187
+645983,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002458528484354801
+649652,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00018277616705700663
+597940,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005017035952466889
+8423,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0036199660987205054
+982118,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002442652986392574
+1256657,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00029411641572314365
+203080,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000577428806598228
+307611,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.976687088100687e-05
+26135,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008214457571616662
+593877,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000435573940967129
+312337,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007469638896036533
+1285412,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00020673368670571528
+12103,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00162190529964436
+365658,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011997412892941128
+974861,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,2.500960328287998e-05
+939111,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0033728391759707313
+649316,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00045394689802391987
+1284412,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006816542848311769
+1283533,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004209712884133588
+867909,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0034339842860999763
+1239516,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.923507447216663e-05
+106064,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007269141162711538
+1234462,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004834215717370516
+1274681,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.702976836287185e-05
+1019938,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011561573248361983
+1295747,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009711877091094561
+895112,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00024012832777066078
+866871,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005271509790204227
+1134337,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017891091941565735
+688650,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010922328155101605
+359633,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001959023227545493
+311735,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005724740599258305
+1287762,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002473946060528842
+39659,random,converged,out of region,Z2i>=1 violated,out of region,Z2i>=1 violated,out of region,Z2i>=1 violated,1e-30,200.0,0.008912887826308323
+86992,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002055594734311035
+1267968,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002093009040680736
+1263976,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00012289563918091337
+359665,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011021381857692387
+699317,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017293680104171655
+24890,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013933459897337533
+416351,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0022497548265134845
+795869,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004043972436282378
+1282644,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003315841828872653
+116172,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0020135458268302217
+1111180,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.011990125007786375
+422346,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0034588111716829096
+20524,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013708562470251813
+1174180,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.192771370136867e-05
+1197512,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00012068893392358892
+204273,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000356114614009138
+135026,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002998447490268378
+1238910,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004699293983565414
+1242343,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004031107911612339
+359440,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015417393465029326
+1179374,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002234396851401604
+1117515,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001166875968405051
+216313,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007270298038176311
+20597,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001921598489602166
+229740,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009014725278859104
+868421,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005407353036490638
+217388,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00018353090764610687
+647040,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0019142852629484618
+652672,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013126393794864018
+337186,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007695662195207473
+622170,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00023473405777999556
+105106,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013717246963710968
+20516,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0021928737818099945
+1294417,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.72752661959907e-05
+779516,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007781180151438647
+1009443,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00018514570059621443
+1114525,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.044277338819538416
+562846,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00039436596755819885
+1257523,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001738319209180625
+416408,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00046365309673360926
+927760,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017452972748448442
+1284839,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011274863689715754
+1238743,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016407834332654383
+687030,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00040504572903897587
+1285201,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002174425627836896
+131571,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006348478850068802
+1287250,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00025559794014870697
+1218107,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.015222179162849674
+24902,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002058059866829386
+843228,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00012889430883255418
+501664,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.06255988428573887
+43799,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011810196137731153
+207607,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00020980658132161735
+684972,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005493590733535779
+1274959,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014138380115199842
+1018609,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00033671582482453795
+19732,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0070526134358836435
+1275696,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003516662022680672
+1246677,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00029192495616720096
+981156,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019336264372190356
+1241672,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00018296931477685216
+1269741,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005389155351407036
+12810,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009356893326179569
+980357,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002788397603831557
+646110,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.888674012622019e-05
+1285004,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.588536161887445e-05
+1260239,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014051518924319522
+361677,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015119364123526008
+938736,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013413398118914067
+599821,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00039231451734721823
+1020417,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005031214302789917
+100307,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005895967860327584
+943790,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003777762365855033
+1282580,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.155872190931304e-05
+772585,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001153363367419544
+106343,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004029713076112364
+1236357,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007994480594004238
+997233,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0038884597832814674
+1206531,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.007340196496216e-05
+26122,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0053655054033114455
+1065083,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00035098352695819217
+196112,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010107376673665518
+858296,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005192243412117444
+1057283,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007879589705522662
+1294328,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011435574980875665
+8282,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002672974214258289
+47187,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00035908057687545757
+107324,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002750830697995445
+264727,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015671577738990874
+114533,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005409894503146832
+607942,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00031852909914663726
+1280379,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0075281270170992134
+823853,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005875981755603558
+1290143,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00012919247086492955
+569044,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004858128321506507
+1289929,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00018856891049382147
+6817,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0019831931142552505
+651028,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.227657380472801e-05
+639541,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014169505429900882
+126471,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005542729862197416
+935743,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00041450548020616207
+366800,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001277797412363196
+361895,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010675121533369244
+975762,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005699616855852883
+1115943,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001473350648262464
+1018659,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001106611522474003
+965425,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017607439284426436
+410852,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011860055745599068
+794386,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025059011251633277
+364136,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0068573822094461995
+275942,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012130249933315844
+784399,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013595500870646667
+1077059,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005909149283883976
+1268185,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.4932702400454683e-05
+75298,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.292287845451613e-05
+1101849,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00029319161920877816
+680358,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010149511635430151
+357222,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009809572596285853
+36200,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.014632395517378721
+353886,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001526456022462512
+271300,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025244631279818406
+281641,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009260649672864279
+653803,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00212335388935857
+1234678,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.35129394615507e-05
+8371,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003082974025056779
+1271998,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0043454894394128266
+1289037,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017431755836544574
+806175,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003727118996198715
+712395,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005003086902587269
+1215936,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00034474725405048227
+1274365,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00034440357453299254
+860635,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.932322620682824e-05
+206896,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010695213802406667
+1136661,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013391536107887052
+110153,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000987381083062846
+1095476,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001459983197088719
+1293667,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00028016070067329337
+1259247,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013338954695246634
+1286424,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001283233857137667
+1079882,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,2.872289323623444e-05
+1259188,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00043609685257523005
+619158,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002065257138754296
+1268578,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003709721019562426
+856345,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015758638325741095
+656407,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008279735048848052
+799821,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000699989969330504
+1069050,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010239465309602989
+952828,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.375420335820393e-05
+1004136,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003770396033818641
+1284127,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008213997336952558
+821757,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00029868718664663777
+751825,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002421405397774212
+6861,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001335094135266868
+575193,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002450447222612498
+866047,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011606810917690203
+1216254,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00015849149163909328
+1004418,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006179557177146988
+132134,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013980164243999806
+40229,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0036664671599771653
+202502,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0026069157570266094
+757603,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005963343222634841
+1104530,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005699422609289803
+1115823,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004458744335015452
+1266354,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0016759126106372917
+432590,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005855306070644938
+1258132,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00020280212199964446
+1019764,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005560353437718748
+43051,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017265809779155918
+1218281,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002494898738530792
+1274141,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,9.99358998887735e-05
+1213701,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00028005890660828174
+8471,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025692463695568403
+870330,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001365173361536563
+645731,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010545293692568343
+1295597,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002375161877772779
+121896,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013574574812763942
+583024,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005761517164057146
+40712,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001565429189154501
+1290852,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019855504184090045
+1197568,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006331960962652401
+1234867,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007950761298107457
+1190132,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014001893806558926
+9969,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01104880580655656
+568720,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002162411061961515
+835331,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014195430933998162
+35184,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003104330735634153
+1111594,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0029141396148464178
+690932,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013554499112276597
+19211,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001139896850999984
+519020,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005886713128033562
+1194100,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017585159511953032
+1152528,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001638008045152199
+1286398,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003665276478892199
+1276482,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014692051499849053
+1015322,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008149088886962943
+1257081,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008723442393207827
+472888,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0018349015169075973
+1053780,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0034708617105816044
+1046860,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0016655414433821912
+1250487,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019404073323331115
+1265510,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00031323757575670925
+862365,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0023121082827046433
+1200909,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00029924328316384977
+1194714,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001885658705571256
+1145226,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00015333377752899883
+319095,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00015677541904278252
+626172,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015462309527385348
+1289601,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.0787849887813786e-05
+638799,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00022028944153661587
+330509,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016714066899737454
+108386,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001310607436121669
+1259810,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006784504466726503
+111234,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000984273488068931
+2492,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008587522181340768
+620635,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00036601679404185884
+621288,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007869937437754317
+393337,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010394985733530131
+869116,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003347697926554298
+867533,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000417750801848946
+267999,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0031592850506343443
+1176470,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005013660297013159
+1214850,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007805743957302247
+366810,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013961621357857542
+841640,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010686201507226972
+1168998,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005232233070670085
+728404,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005211032419670269
+806150,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002052645499640198
+1204293,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005635007359771882
+117224,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002590490627440096
+314219,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006140350983317485
+1075023,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002816367061249961
+1267466,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011920541653142797
+693492,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002737046692922892
+1240978,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00029952343377014296
+1017876,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004322366358761898
+1212331,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006355518626471144
+654356,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010552970031868314
+1241304,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002858430323405675
+1202796,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,9.245597259720788e-05
+1292951,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003617101433352475
+110603,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025410377474249426
+1205935,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007751580423339414
+813407,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00042773206193916154
+1115832,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00012000689337767682
+1217582,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000621979431870491
+1039806,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003083715839661792
+1224228,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003561830974763759
+1288975,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006792269559666816
+1175801,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.830067870933162e-05
+719893,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.725121705802797e-05
+40107,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002556681995463517
+398930,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014891718632347904
+212591,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.739011005889943e-05
+887646,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007345361927368115
+1294509,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000813533600894496
+445569,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009432254886740553
+1169309,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002734592624904589
+1104248,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0039525690323501525
+300316,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.125200931197696e-05
+732267,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00012910539038771558
+1224486,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011443928510681764
+1266926,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014858317944995604
+1220300,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002068603685833272
+846836,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002638997481481631
+49829,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.815529952001328e-05
+662318,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0016073551942490127
+203103,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010607420505710417
+1061958,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.652631954536377e-05
+31786,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.04525891227152497
+438907,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.535498920476426e-05
+343195,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001066908487516014
+206957,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019583042865481921
+276880,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008262550853348293
+8233,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008543921236717329
+974767,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002667620927068087
+867578,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009845716716226748
+518426,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.017236233891470915
+358485,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.654440278983175e-05
+502070,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005792636746941753
+514092,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00026126360287304616
+444871,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017520223308932628
+203439,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001436477071046326
+18197,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0020063541797714006
+1293308,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002633059391682678
+1231810,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00046041762003755577
+395790,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.0162139842146453
+401021,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025502488121181823
+422236,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003554880366025779
+859163,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.758713420627667e-05
+572848,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007155331482058935
+1005011,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005842838666371584
+1231865,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001821167531185191
+432912,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008969007112220871
+1234541,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003229031829170232
+360448,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0022793750282629186
+1274134,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00040103978019118917
+201236,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001817498325363018
+562830,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003431547701855727
+443642,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001974661079069918
+1288657,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000136059201696898
+902015,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000211186048183424
+1216055,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00045625655704504674
+1018902,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005862031402497347
+611279,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005210616273486615
+200558,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007983329709152804
+1130298,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006894526404085716
+1295155,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00015688427720957998
+1029113,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001415342146042176
+638505,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01170338958160162
+357227,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005199251370733247
+27130,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00497765307975055
+611843,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00014365135699563418
+1284071,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000266245299323487
+201390,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016849560640885922
+118234,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00025046995364981517
+16365,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003976622487094867
+35924,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0032647443072313007
+1279018,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002201484327393141
+1174020,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009288938632388736
+399885,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000668775372736396
+207914,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007036473239261883
+190576,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00046252124459443105
+627374,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02382849709978995
+1282363,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010237487021666554
+688725,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00018006420113251555
+21740,random,diverged,runaway,,runaway,,runaway,,,,
+1054269,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00029973403362101565
+1246926,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017984433294177644
+1296528,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.939976401527599e-05
+15182,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.017379898907229793
+1274847,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00033714677720179774
+1287013,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,2.2917640773341713e-05
+364124,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001809628134987673
+217206,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002008929894161665
+651752,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025879688289447717
+1194111,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00041674826150572803
+1078008,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011652287242126037
+542496,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.1150184267284384e-05
+1214729,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.407354050432749e-05
+332668,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001673153705300858
+1001491,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019608605444211005
+1073763,random,left region,ruled out within delta,,undecided,"exclusion undecided, 92.3% of the box excluded",undecided,"exclusion undecided, 12.3% of the box excluded",,,
+810102,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004253591515514928
+649194,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00035537532909839855
+1236015,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0032847674852435403
+1175644,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006794566170317372
+265377,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0023247152965223524
+1174246,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00040857558866933056
+1121228,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019553532505194588
+982192,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00010925885263089926
+1264692,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0024856026193292107
+652613,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001988670392299961
+720209,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00017745339275444832
+644261,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01145678878680301
+1061635,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00028198022709571895
+1223871,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005384007664012004
+1272167,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.417662139839319e-05
+664768,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001379912404654544
+16796,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00717476459777146
+770038,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00016251010611722909
+1285485,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002203240674822343
+1209478,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007729944231221647
+40843,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0019610018998858516
+359010,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.025009089912893266
+13858,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015893697636488987
+1275614,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004148583765556295
+201369,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001636786293533495
+866544,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007640855839070794
+609702,random,left region,ruled out within delta,,undecided,"exclusion undecided, 78.4% of the box excluded",undecided,"exclusion undecided, 17.0% of the box excluded",,,
+1252489,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013537176234105816
+363692,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003502787375192163
+1242338,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001899070466316933
+814,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00021287324743037562
+121045,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006616334202344502
+1224613,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,6.499229651576541e-05
+1263048,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002746156616232155
+94620,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008110754041932918
+623670,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,9.235195609413092e-05
+654120,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00024069293950608998
+870038,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,8.456740296776207e-05
+373989,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013865426999544299
+427813,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010974266979738119
+229734,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0027975484301378823
+17265,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002774664442224636
+114197,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006647577724583287
+1146015,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019245990441645852
+1241532,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000167576246104616
+428058,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015827246576674994
+102506,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007971738005958468
+1244053,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013755730873166747
+114573,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00020012318838734543
+1260279,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.462166255350391e-05
+1227412,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001193120847881419
+359482,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011821713630675108
+928633,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009346265886693855
+1246055,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001044570056612324
+1019122,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00029575094933123803
+481936,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017913921857886147
+220088,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0029289147545743634
+332487,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015951500231450283
+800538,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017659036437432962
+1094561,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003702105535428699
+410829,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001406403626347051
+366752,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003327705213645773
+863083,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004082951285651017
+501843,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0026123533512401862
+1295014,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000608599104947465
+1130553,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009386647772611091
+779502,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0021868558790310256
+803322,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002623956485125237
+803711,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002437153695517896
+690481,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001048328070459636
+452088,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00026504207770143676
+1019836,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007784358443416371
+1231376,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008745653109972971
+107723,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00022959782877039522
+810127,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0024524247127022994
+1295257,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00037492357334499224
+1192551,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00043055561433073694
+965688,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004533925535642492
+1178264,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000773575710370543
+927726,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004913004327554267
+1216263,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005023470698586737
+1212148,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012916833058069603
+1249029,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000784511590933235
+753410,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013618671318418966
+1265728,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008053877152515447
+272863,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0031235109300580947
+1016634,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003470237998116777
+1242797,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0026079410647441535
+8364,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008004958249946569
+699491,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00028577678861195553
+559921,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010944237329558325
+1289540,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001640524426386137
+627656,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,7.990458931172193e-05
+206364,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.012908164041086353
+112953,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001123044804385927
+620545,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002759642048069793
+1254212,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00026425100450393316
+1086567,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005929326897421264
+1279388,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007801386574076111
+1272455,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,4.485978057919686e-05
+312612,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0002799155745393571
+941294,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005817973481133566
+526707,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010240260471446204
+1275712,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008924220044576256
+32791,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.024940516480368973
+1174150,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008443157364576398
+1261,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.06777318509812646
+1262,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.08244662059406674
+2545,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03486539696363344
+2910,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+3170,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.06825234519095147
+8953,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+10001,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+10503,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+10605,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+10945,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+13820,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+15524,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03633989611343693
+15525,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.04819103706659219
+15529,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+17152,suspect,diverged,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+19501,suspect,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009241146610481086
+20493,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+21058,suspect,converged,"proved, moved",,"proved, moved",,"proved, moved",,1e-30,200.0,0.12431366832109512
+21259,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+21635,suspect,diverged,runaway,,runaway,,runaway,,,,
+21740,suspect,diverged,runaway,,runaway,,runaway,,,,
+21743,suspect,diverged,runaway,,runaway,,runaway,,,,
+21751,suspect,diverged,runaway,,runaway,,runaway,,,,
+21917,suspect,diverged,runaway,,runaway,,runaway,,,,
+22305,suspect,diverged,runaway,,runaway,,runaway,,,,
+22312,suspect,diverged,runaway,,runaway,,runaway,,,,
+22525,suspect,diverged,runaway,,runaway,,runaway,,,,
+22765,suspect,diverged,runaway,,runaway,,runaway,,,,
+23541,suspect,diverged,runaway,,runaway,,runaway,,,,
+23543,suspect,diverged,runaway,,runaway,,runaway,,,,
+23545,suspect,diverged,runaway,,runaway,,runaway,,,,
+24755,suspect,diverged,runaway,,runaway,,runaway,,,,
+25250,suspect,diverged,runaway,,runaway,,runaway,,,,
+25903,suspect,diverged,runaway,,runaway,,runaway,,,,
+26649,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+27287,suspect,diverged,runaway,,runaway,,runaway,,,,
+27825,suspect,diverged,runaway,,runaway,,runaway,,,,
+27836,suspect,diverged,runaway,,runaway,,runaway,,,,
+28264,suspect,diverged,runaway,,runaway,,runaway,,,,
+28276,suspect,diverged,runaway,,runaway,,runaway,,,,
+28666,suspect,diverged,runaway,,runaway,,runaway,,,,
+29669,suspect,diverged,runaway,,runaway,,runaway,,,,
+29938,suspect,diverged,runaway,,runaway,,runaway,,,,
+29941,suspect,diverged,runaway,,runaway,,runaway,,,,
+29942,suspect,diverged,runaway,,runaway,,runaway,,,,
+30421,suspect,diverged,runaway,,runaway,,runaway,,,,
+30641,suspect,diverged,runaway,,runaway,,runaway,,,,
+30859,suspect,diverged,runaway,,runaway,,runaway,,,,
+30871,suspect,diverged,runaway,,runaway,,runaway,,,,
+31050,suspect,diverged,runaway,,runaway,,runaway,,,,
+31051,suspect,diverged,runaway,,runaway,,runaway,,,,
+31202,suspect,diverged,runaway,,runaway,,runaway,,,,
+31215,suspect,diverged,runaway,,runaway,,runaway,,,,
+31348,suspect,diverged,runaway,,runaway,,runaway,,,,
+31424,suspect,diverged,runaway,,runaway,,runaway,,,,
+31432,suspect,diverged,runaway,,runaway,,runaway,,,,
+31443,suspect,diverged,runaway,,runaway,,runaway,,,,
+31445,suspect,diverged,runaway,,runaway,,runaway,,,,
+32307,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+33622,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+33903,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+35238,suspect,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013361272374272006
+35436,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+35438,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03357183800385535
+35439,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.05552768171842567
+35440,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.041235418249378486
+36215,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+36434,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+37618,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+39593,suspect,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009944864235605286
+39981,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+40474,suspect,converged,"proved, moved",,"proved, moved",,"proved, moved",,1e-30,200.0,0.14961865372346378
+41086,suspect,converged,"proved, moved",,"proved, moved",,"proved, moved",,1e-30,200.0,0.19638014006072282
+42313,suspect,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+42572,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.013420888292330563
+110680,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.027767439427727008
+110851,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.040746133253491225
+118315,suspect,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.09656259544417016
+1261,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.06777318509812646
+1262,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.08244662059406674
+2545,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03486539696363344
+2910,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+3170,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.06825234519095147
+8953,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+10001,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+10503,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+10605,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+10945,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+13820,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+15524,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03633989611343693
+15525,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.04819103706659219
+15529,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+15846,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.014557976689967842
+15878,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009177630640984974
+15883,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.018281881213611247
+16024,suspect_G,left region,ruled out within delta,,undecided,"exclusion undecided, 94.0% of the box excluded",undecided,"exclusion undecided, 80.1% of the box excluded",,,
+16107,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03657624761219968
+16110,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02123181594317219
+16698,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.04521423508351547
+16931,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.020207271114006047
+16933,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.050566133717528675
+17103,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+17152,suspect_G,diverged,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+17261,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02278936260830549
+19501,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009241146610481086
+20303,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.029598706200715214
+20479,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.015692157726254034
+20481,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.024352681287706852
+20485,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03644716679833105
+20493,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+20538,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.025526079012523906
+20539,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.030677403394192396
+20731,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.023961924855722024
+21058,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, moved",,1e-30,200.0,0.12431366832109512
+21259,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+21317,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.09093317160330344
+21410,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003667721217949642
+21472,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.011173055612923975
+21498,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.07164940268677693
+21500,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.04107319179498066
+21635,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+21705,suspect_G,left region,"proved, moved",,"proved, moved",,"proved, moved",,1e-30,200.0,0.17604501336702236
+21740,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+21743,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+21751,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+21910,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+21917,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+22079,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+22305,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+22312,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+22435,suspect_G,converged,out of region,Z2i>=1 violated,out of region,Z2i>=1 violated,out of region,Z2i>=1 violated,1e-30,200.0,0.11450671053025778
+22525,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+22765,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+23541,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+23543,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+23545,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24293,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24314,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24321,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24322,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24326,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24333,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24338,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24339,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24686,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24698,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24703,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24705,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24709,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24714,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24716,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24717,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24718,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24730,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24734,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24735,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24739,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24741,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24742,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24743,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24755,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+24956,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003945668861907033
+24958,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006229302444463989
+24967,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007576022675416689
+24968,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007068358601557186
+25189,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25197,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25206,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25207,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25216,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25221,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25225,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25226,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25239,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25250,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25266,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25328,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006720873403143331
+25329,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004692397908234537
+25330,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01592417067877875
+25573,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006639843356715684
+25577,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010001287908513115
+25579,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006520277368285875
+25642,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00838858290707808
+25647,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.012169022488221251
+25650,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008988771312144764
+25653,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008463670779607005
+25656,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.013642975581160705
+25657,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009011032000636465
+25661,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005239006070100337
+25663,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00632789985416495
+25666,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0074856358065144134
+25667,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.012699454539931045
+25670,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004668886816888796
+25672,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007673542652184239
+25673,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005082424295537753
+25675,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.0166401508680386
+25680,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004114841175031664
+25681,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.012233653927616288
+25682,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008421407980054016
+25841,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25842,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25843,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25844,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25845,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25846,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25849,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25854,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25859,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25868,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25884,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25903,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25918,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25925,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25933,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+25945,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+26036,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.019384379454925844
+26043,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.014431820785950657
+26045,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006175624805419669
+26046,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007699394093930314
+26047,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008586287455360355
+26062,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004051956674538562
+26069,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010340585968712079
+26070,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007183190874435235
+26073,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.011018651500061396
+26074,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010163432694164056
+26075,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006242502224890947
+26078,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0067704829104997845
+26136,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003245800835769423
+26137,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004638487539040994
+26138,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0081058366634648
+26649,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+27151,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00952524416982714
+27152,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009785468394465476
+27156,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.013985295712518738
+27161,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010739259419535126
+27168,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010472017317050154
+27169,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02010754138493559
+27174,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.014070113484365331
+27175,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00950290892063681
+27237,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27259,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27267,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27286,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27287,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27301,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27312,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27321,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27323,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27326,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27329,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27335,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27336,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27338,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27339,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27341,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27349,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27356,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27359,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27360,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27535,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007777126281617741
+27537,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.012463125459558078
+27538,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005518060502916894
+27541,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009029481269833006
+27543,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010938982379854089
+27544,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0022103640467121036
+27545,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008144594207628014
+27549,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01120687899990944
+27551,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006578913780778706
+27554,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.013200333325707829
+27555,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003267727430069286
+27557,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006558542327342326
+27560,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010758298782303392
+27561,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006279481789928584
+27562,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.011769591311312805
+27565,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009320725048881059
+27567,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008204694769355684
+27571,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00909093190797326
+27577,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01298308384320992
+27578,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003933616553206986
+27633,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006168793169874005
+27635,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005558910230257554
+27636,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005594905667953267
+27816,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27825,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27836,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27837,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27855,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27859,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27865,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27871,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27877,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27880,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27885,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27886,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27895,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27896,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27900,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+27902,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28127,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0049545200682089945
+28133,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009299711081798043
+28135,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004533354604351948
+28137,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008671948165044518
+28246,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28250,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28253,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28257,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28264,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28265,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28267,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28268,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28272,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28276,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28278,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28279,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28285,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28286,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28288,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28291,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28296,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28302,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28308,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28628,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28629,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28632,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28634,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28636,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28638,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28639,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28642,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28644,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28648,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28651,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28660,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28666,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+28672,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+29113,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+29399,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+29669,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+29672,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+29675,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+29938,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+29941,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+29942,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+30421,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+30517,suspect_G,converged,out of region,Z2i>=1 violated,out of region,Z2i>=1 violated,out of region,Z2i>=1 violated,1e-30,200.0,0.08939043930632702
+30641,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+30734,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.030110337665431208
+30738,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.019364667505576298
+30739,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.020506418310341508
+30859,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+30871,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+31050,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+31051,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+31202,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+31215,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+31348,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+31424,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+31432,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+31443,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+31445,suspect_G,diverged,runaway,,runaway,,runaway,,,,
+31461,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.04028916587832049
+31644,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03988620162655956
+31646,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02874442722755459
+32137,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.04240863402862863
+32140,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.040189809910851255
+32141,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02254998367576241
+32142,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.023569335132471576
+32143,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.062451875741800826
+32294,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.032461785076102465
+32295,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.029918261306717035
+32299,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008135613599558606
+32300,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.020065602797078304
+32307,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+32347,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007451268047914731
+32493,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.014975227620204227
+33622,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+33866,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.022968422372489482
+33903,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+34157,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.035331932089399845
+34373,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.025183784957051265
+34376,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.07001781468117335
+34807,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, moved",,1e-30,200.0,0.36264703313048346
+34941,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.05799125829558763
+35026,suspect_G,left region,ruled out within delta,,undecided,"exclusion undecided, 94.0% of the box excluded",undecided,"exclusion undecided, 79.8% of the box excluded",,,
+35059,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0066072507545339955
+35105,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02251211543566763
+35107,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.021013874811375424
+35136,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.020406942848425275
+35238,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013361272374272006
+35436,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+35438,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03357183800385535
+35439,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.05552768171842567
+35440,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.041235418249378486
+36215,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+36434,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+37618,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+39593,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009944864235605286
+39981,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+40474,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, moved",,1e-30,200.0,0.14961865372346378
+41086,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, moved",,1e-30,200.0,0.19638014006072282
+42313,suspect_G,left region,undecided,least squares creeping,undecided,least squares creeping,undecided,least squares creeping,,,
+42572,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.013420888292330563
+96285,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.014347428524532333
+96288,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008617721528335927
+101876,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0018202180622177435
+103583,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0008195165224423952
+103585,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014008749761310225
+103587,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002411079779644623
+109548,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0067304514164951285
+109554,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0044803576882634175
+109788,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002272368743094349
+109789,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009809673667589718
+109792,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0033524430676785616
+109793,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001083732147862496
+109795,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0016212326682872914
+109796,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002387931808538644
+109799,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0005834390542026635
+109976,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00041889566359669275
+109978,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001202084141386007
+109979,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0024536837519447555
+109980,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0016650085231727499
+109983,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009941596514922543
+109984,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011759536804638825
+109986,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0022893485030720806
+109987,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000710420786236806
+109988,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010097394880254043
+109989,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0029969697894163217
+110152,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00047045256266152057
+110153,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000987381083062846
+110154,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0003815828820689156
+110292,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009565784827624592
+110676,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001550624301910618
+110677,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025994863326759005
+110680,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.027767439427727008
+110682,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02728582684820067
+110683,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02003303249705305
+110685,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02588888014035853
+110747,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001400295968199254
+110748,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0024192348207907276
+110749,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010594966821725824
+110750,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0018560932649477134
+110753,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.014310243673124666
+110807,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00161998727163679
+110845,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017480916844050522
+110846,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000828993018345745
+110847,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.027743201093201584
+110850,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0035542814128306263
+110851,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.040746133253491225
+110852,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.016903435213636037
+110920,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004908925734808441
+110957,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002668401998529342
+110960,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005102993883829479
+111059,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001007905119146385
+111061,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010461090480151983
+111064,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004696195728714589
+111100,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002242359862135732
+111101,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010821643260305769
+111102,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005114464258594387
+111104,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004755051579012845
+111267,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014701738414538892
+111268,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014896015226601412
+111270,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01074995219602864
+111467,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0077641030944781975
+111469,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014276023399791375
+111470,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009186390369246848
+111471,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0050904167167924895
+111681,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0026139474474035566
+111920,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003953645638638245
+116617,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00857436978964521
+116620,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00559137910015305
+116936,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003756930143633184
+117197,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00861941831847054
+117199,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005075812578244073
+117402,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005633321340231955
+117403,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0040306244012535955
+117440,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0022204646280697426
+117441,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005934108945346837
+117442,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0038633009105507638
+117625,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003747526776444144
+117626,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007501122103227911
+117627,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03949223000226488
+117629,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006387254228516249
+117632,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0032586200628375315
+117756,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002496478749081783
+117800,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008667515008668254
+117803,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.011951746837576337
+117805,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007346714628060915
+117806,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003591513284550683
+117921,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0015335120425371569
+117923,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.025897895880519526
+117925,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02493889219549869
+117960,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0032281860441523555
+117961,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.027431542751085003
+117963,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01688088175253141
+117965,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0016672642584073922
+118079,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010549416364343154
+118085,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006222645122266663
+118178,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.017993907521884414
+118180,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008524738312879533
+118181,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002545619650051355
+118182,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004254074086339171
+118183,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004658728948795592
+118187,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002561774409536993
+118188,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009853539840316257
+118252,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.027392199013066207
+118254,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.012931982222458888
+118255,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.027353470367494023
+118256,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.0300979448044337
+118257,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.015281144300018382
+118260,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008286418496819544
+118262,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0009581052822717383
+118314,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02592519845141242
+118315,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.09656259544417016
+118316,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.018638580809727683
+118317,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003512180776050071
+118320,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0023509651339794083
+118321,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0044178912478646795
+118323,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008327444485021231
+118324,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0036297501467727994
+118327,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0025418383377809836
+118328,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007670911232333847
+118329,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0016084863811726916
+207387,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.06600183152532359
+210146,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003618626952506914
+210148,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0058805566686025304
+210149,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004986647525045627
+210150,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.013639926262598003
+210210,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.020220242677946608
+210212,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0032771500978207675
+210213,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003581408929836396
+210214,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008323579588805807
+210269,suspect_G,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000644188890521782
+210272,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013147905037281448
+210275,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03449176826591735
+210276,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01807420858512091
+210277,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03670365948282761
+210278,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02364372872747578
+210303,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005078853484570861
+210395,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008157132375640976
+210396,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.015865347805104554
+210397,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.013514624035316138
+210398,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008609885847565184
+210435,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008250109387570781
+210437,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0013852207332572036
+210588,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002505941725757536
+210591,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004264978431087455
+210724,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.016007916982504526
+210726,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008759276110909408
+210728,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.019620272432658875
+214442,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.007044283300055068
+214468,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003843982006793717
+214472,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002628386894505663
+214694,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004614934594861835
+214696,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0014406667687912186
+214911,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011397257685868373
+214912,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004422059546333578
+214913,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005743413841009503
+214914,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.019137426611226225
+215052,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.030911548413233972
+215058,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004958157332958954
+215085,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0012136583294916875
+215087,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005514722581090764
+215088,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008931678539321674
+215237,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0028973769857954744
+215238,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004704316575605485
+215241,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0034342552496172667
+215347,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009025918817203514
+215350,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02378166146463859
+215365,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003569170477247434
+215366,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006235781526720121
+215371,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002141282105061667
+215372,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00226104149806654
+215458,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.012346802508016407
+215460,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010610025713064207
+215461,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00376097893743769
+215464,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005544399358598993
+215466,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0038939076627562876
+215467,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0020070636736703017
+215468,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0057725949251858965
+215524,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005384402898033632
+215525,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003669702778116104
+215528,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.012449260029944497
+215530,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0029259661934602963
+272819,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010678756060514096
+272863,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0031235109300580947
+272949,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0033015951147166048
+272951,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0030925235784237857
+272952,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005653657663923556
+273081,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00363186258263456
+275948,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0031629411456937017
+276147,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009620899458313726
+276150,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.010145942834409236
+276322,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0019836097805793393
+276483,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00871608465450892
+276629,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003577614209778072
+276630,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.016170930601399677
+276745,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003369253791973548
+276746,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005045286548160016
+276840,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.006937538531031807
+276887,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008098063987478019
+276888,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0011941992467733897
+276890,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0024910517825092356
+309494,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00109301863167171
+309573,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00854293026185946
+311787,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.008713425897420617
+312171,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0043861121178618
+312566,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002224252112460004
+312644,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005752858322402903
+312645,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00206515488574078
+312681,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005086784551198327
+312682,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003787668243965662
+312683,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0033460538008948395
+330725,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004698608205953334
+330868,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017245730249405822
+333067,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.005676114525944348
+333081,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.002050311589631295
+342856,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004521047524458456
+342857,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003255391276340235
+342858,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0020569663960249285
+359902,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.046071481478771506

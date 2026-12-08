@@ -4,7 +4,8 @@
     fluxes = (m1, m2, m3, n1, n2, n3)
     backend = "float"  numpy float64; x and fluxes may be arrays of rows
             = "mpmath" MP_DPS digits
-            = "arb"    python-flint balls at ARB_BITS bits
+            = "arb"    python-flint balls at ARB_BITS bits (or `bits`); the
+                       entries of x may be floats or arb balls (a box)
 
 All three run the same generated code; only the number type differs. Complex
 arithmetic uses complex/mpc/acb, and real and imaginary parts are taken at the
@@ -73,6 +74,8 @@ def _function(name):
         return _compile([build_V(ex)])
     if name == "EK":
         return _compile([ex["EK"]])
+    if name == "KZZb":
+        return _compile(list(ex["KZZb"]))
     if name == "dV":
         V_expr = build_V(ex)
         return _compile([sp.diff(V_expr, v) for v in X])
@@ -82,7 +85,16 @@ def _function(name):
     return _compile([sp.diff(f, v) for f in DW for v in X])  # "dDW", row by row
 
 
-def _evaluate(name, x, fluxes, backend):
+def _ball(v):
+    """A real ball for one coordinate. An mpf is refused: float() would round it."""
+    if isinstance(v, flint.arb):
+        return v
+    if isinstance(v, float):
+        return flint.arb(v)
+    raise TypeError(f"arb back-end needs a float or an arb, got {type(v).__name__}")
+
+
+def _evaluate(name, x, fluxes, backend, bits=None):
     """Complex values of the named expression list on the chosen back-end."""
     f = _function(name)
     values = [*x, *fluxes]
@@ -97,8 +109,8 @@ def _evaluate(name, x, fluxes, backend):
             out = f(*args, mp.mpc(0, 1), +mp.pi, mp.zeta(3), mp.mpf(1))
             return [mp.mpc(v) for v in out]
     if backend == "arb":
-        with flint.ctx.workprec(ARB_BITS):
-            args = [flint.acb(float(v)) for v in x] + [flint.acb(int(v)) for v in fluxes]
+        with flint.ctx.workprec(bits or ARB_BITS):
+            args = [flint.acb(_ball(v)) for v in x] + [flint.acb(int(v)) for v in fluxes]
             out = f(
                 *args,
                 flint.acb(0, 1),
@@ -133,31 +145,38 @@ def grad_V(x, fluxes):
     return _evaluate("dV", x, fluxes, "float").real
 
 
-def _split(z, backend):
+def _split(z, backend, bits=None):
     """[Re z0, Im z0, Re z1, Im z1, ...]"""
     if backend == "mpmath":
         with mp.workdps(MP_DPS):
             return [part for v in z for part in (v.real, v.imag)]
-    with flint.ctx.workprec(ARB_BITS):
+    with flint.ctx.workprec(bits or ARB_BITS):
         return [part for v in z for part in (v.real, v.imag)]
 
 
-def F_susy(x, fluxes, backend="float"):
+def F_susy(x, fluxes, backend="float", bits=None):
     """(Re, Im) of D_tau W, D_Z1 W, D_Z2 W: 6 real numbers."""
-    z = _evaluate("DW", x, fluxes, backend)
+    z = _evaluate("DW", x, fluxes, backend, bits)
     if backend == "float":
         return np.stack([z.real, z.imag], axis=1).reshape((6,) + z.shape[1:])
-    return _split(z, backend)
+    return _split(z, backend, bits)
 
 
-def J_susy(x, fluxes, backend="float"):
+def inverse_metric_Z(x, bits=None):
+    """The 2x2 inverse Kahler metric K^{Z Zbar} (the KZZb file) as arb balls.
+    It does not depend on the fluxes."""
+    a, b, c, d = _split(_evaluate("KZZb", x, [0] * 6, "arb", bits), "arb", bits)[0::2]
+    return [[a, b], [c, d]]
+
+
+def J_susy(x, fluxes, backend="float", bits=None):
     """6x6 Jacobian dF_susy[i] / dx[j]."""
-    z = _evaluate("dDW", x, fluxes, backend)
+    z = _evaluate("dDW", x, fluxes, backend, bits)
     if backend == "float":
         z = z.reshape((3, 6) + z.shape[1:])
         return np.stack([z.real, z.imag], axis=1).reshape((6, 6) + z.shape[2:])
     rows = []
     for i in range(3):
-        parts = _split(z[6 * i : 6 * i + 6], backend)
+        parts = _split(z[6 * i : 6 * i + 6], backend, bits)
         rows += [parts[0::2], parts[1::2]]
     return rows
