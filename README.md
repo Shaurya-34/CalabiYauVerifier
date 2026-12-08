@@ -26,6 +26,14 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt
 ```
 
 ```powershell
+.venv\Scripts\python.exe -m verifier.susy_diagnostics
+```
+
+```powershell
+.venv\Scripts\python.exe -m verifier.m2_newton
+```
+
+```powershell
 .venv\Scripts\python.exe -m pytest -q
 ```
 
@@ -52,6 +60,61 @@ generated code. `x = (taur, taui, Z1r, Z1i, Z2r, Z2i)`,
 `F_susy = (Re, Im)` of `D_tau W`, `D_Z1 W`, `D_Z2 W`.
 
 The tests use seed 1 and save their rows to `results/m1_test_rows.csv`.
+
+## SUSY row diagnostics
+
+`results/susy_diagnostics.parquet` has one line per SUSY row (127,241):
+`F2` (unweighted `|F_susy|^2`), `DtauW2`, `expK`, `G = V/e^K` (the
+metric-weighted norm of `DW`), `taui`, `Z1i`, `Z2i`, `max_abs_coord`.
+
+On the 78 rows with `F2 > 1`, `V` is small because `e^K` is small, not because
+`DW` is near 0:
+
+| median | other SUSY rows | `F2 > 1` |
+|---|---|---|
+| `e^K` | 1.2e-2 | 6.2e-8 |
+| `G` | 1.6e-4 | 3.9e2 |
+
+With the other rows' median `e^K`, none of the 78 would be below the cut. On
+the 7 rows with `F2 > 100`, `|D_tau W|^2` is nearly all of `F2` and `taui` is
+tiny, so the inverse metric `4 taui^2` hides it too.
+
+`F2 > 1` does not find all such rows: 464 SUSY rows have `G > 1` and `F2 <= 1`.
+
+## Milestone 2: 50-digit Newton on `F_susy = 0`
+
+`results/m2_rows.csv` lists 1,000 random SUSY rows (seed 1) and the 78 suspect
+rows. `results/m2_newton.parquet` has the outcome of each.
+
+| status | random | suspect |
+|---|---|---|
+| converged | 994 | 19 |
+| diverged | 1 | 39 |
+| left region | 2 | 20 |
+| singular | 0 | 0 |
+| max steps | 3 | 0 |
+
+Converged random rows moved by a median of 5e-4 (relative), at most 6e-2; 309
+moved more than 1e-3. No row has a huge or non-finite float64 gradient.
+
+A converged point is a numerical zero, not yet a proof that a zero exists. A
+failed row is not a proof that none exists.
+
+A one-off damped least-squares follow-up on the failed rows (not part of the
+code here): five of the six random ones settle where `|F|` is stationary but
+not zero (`|F|` 2e-3 to 7e-3); the sixth and 37 suspect rows run off towards
+large `taui` and `Im Z`; the other 21 were still creeping after 400 iterations.
+
+Choices made here (assumptions):
+
+- "Diverged": one step longer than `1e3 * max(1, |x_stored_i|)` in some
+  coordinate.
+- "Singular": mpmath's LU reports a numerically singular matrix.
+- "Left region": the run ends at the first step that would make `taui`, `Z1i`
+  or `Z2i` non-positive; no damping.
+- Gradient "huge": some `|dV/dx_i| > 0.1`, the scan's acceptance threshold.
+- A row in both groups (21740) is run once and listed in each.
+- `G` depends on the choice of duality frame; `V` does not.
 
 ## Assumptions and caveats
 

@@ -71,6 +71,11 @@ def _function(name):
     ex = load_expressions()
     if name == "V":
         return _compile([build_V(ex)])
+    if name == "EK":
+        return _compile([ex["EK"]])
+    if name == "dV":
+        V_expr = build_V(ex)
+        return _compile([sp.diff(V_expr, v) for v in X])
     DW = [ex["DtauW"], *ex["DZW"]]
     if name == "DW":
         return _compile(DW)
@@ -115,6 +120,17 @@ def V(x, fluxes, backend="float"):
             return abs(value)
     with flint.ctx.workprec(ARB_BITS):
         return abs(value)
+
+
+def expK(x):
+    """e^K in float64 (the EK file). It does not depend on the fluxes."""
+    return _evaluate("EK", x, [0] * 6, "float")[0].real
+
+
+def grad_V(x, fluxes):
+    """dV/dx in float64, as the scan takes it: the real part of the symbolic
+    derivative of the complex V."""
+    return _evaluate("dV", x, fluxes, "float").real
 
 
 def _split(z, backend):
