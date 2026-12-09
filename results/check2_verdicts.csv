@@ -1,0 +1,21 @@
+row,verdict_first,reason_first,verdict_check2,reason_check2,distance_first,distance_check2,agree,excluded_1e-3,boxes_1e-3,excluded_1e-2,boxes_1e-2
+101137,"proved, within delta",,"proved, within delta",,0.0019090186052730133,0.0019090186052730133,True,,,,
+114416,"proved, within delta",,"proved, within delta",,0.0039379175800222325,0.0039379175800222325,True,,,,
+401011,"proved, within delta",,"proved, within delta",,0.001177581659696383,0.001177581659696383,True,,,,
+484697,"proved, within delta",,"proved, within delta",,0.0005053930652513426,0.0005053930652513426,True,,,,
+699491,"proved, within delta",,"proved, within delta",,0.00028577678861195553,0.00028577678861195553,True,,,,
+803883,"proved, within delta",,"proved, within delta",,0.0002459684539602497,0.0002459684539602497,True,,,,
+1239516,"proved, within delta",,"proved, within delta",,7.923507447216663e-05,7.923507447216663e-05,True,,,,
+1244679,"proved, within delta",,"proved, within delta",,0.00017385964732068602,0.00017385964732068602,True,,,,
+574022,ruled out within delta,,ruled out within delta,,,,True,1.0,1.0,1.0,12027.0
+609702,ruled out within delta,,ruled out within delta,,,,True,1.0,1.0,1.0,27655.0
+997229,ruled out within delta,,ruled out within delta,,,,True,1.0,1.0,1.0,3223.0
+1073763,ruled out within delta,,ruled out within delta,,,,True,1.0,1.0,1.0,11459.0
+1289412,ruled out within delta,,ruled out within delta,,,,True,1.0,31.0,1.0,40929.0
+39659,out of region,Z2i>=1 violated,out of region,Z2i>=1 violated,0.008912887826308323,0.008912887826308323,True,,,,
+137607,out of region,Z2i>=1 violated,out of region,Z2i>=1 violated,0.0065319605057134866,0.0065319605057134866,True,,,,
+646292,out of region,Z1i>=1 violated,out of region,Z1i>=1 violated,0.011561366963638013,0.011561366963638013,True,,,,
+652265,out of region,Z1i>=1 violated,out of region,Z1i>=1 violated,0.0011790281804919872,0.0011790281804919872,True,,,,
+1246743,out of region,Z1i>=1 violated,out of region,Z1i>=1 violated,0.0018909277086943106,0.0018909277086943106,True,,,,
+10721,"proved, moved",,"proved, moved",,0.010304508216856065,0.010304508216856065,True,,,,
+358116,"proved, moved",,"proved, moved",,0.01949612049628097,0.01949612049628097,True,,,,

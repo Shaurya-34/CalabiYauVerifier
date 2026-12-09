@@ -1,0 +1,107 @@
+1000 random rows, not confirmed: 41
+verdict
+proved, moved             30
+out of region              5
+ruled out within delta     5
+runaway                    1
+
+1. ROC AUC per feature (fails_when: the side of the feature that fails)
+        feature fails_when   auc   low  high
+        log10_V       high 0.926 0.888 0.959
+        log10_G       high 0.878 0.833 0.923
+       log10_F2       high 0.870 0.814 0.919
+     log10_expK        low 0.760 0.675 0.839
+log10_max_coord       high 0.691 0.604 0.777
+   log10_cond_J       high 0.688 0.608 0.756
+           taui       high 0.687 0.608 0.761
+     lcs_margin       high 0.622 0.508 0.741
+      flux_size        low 0.562 0.465 0.649
+      grad_norm        low 0.550 0.459 0.638
+
+2. Best thresholds, chosen in-sample
+
+  best F1
+        feature        rule  flagged  caught  precision  recall    f1
+        log10_V   >= -4.985       71      27      0.380   0.659 0.482
+        log10_G   >= -2.183       89      24      0.270   0.585 0.369
+       log10_F2   >= -2.423       35      15      0.429   0.366 0.395
+     log10_expK   <= -3.623       54      14      0.259   0.341 0.295
+log10_max_coord    >= 1.113       42       9      0.214   0.220 0.217
+   log10_cond_J    >= 4.517       12       4      0.333   0.098 0.151
+           taui    >= 3.662       92      10      0.109   0.244 0.150
+     lcs_margin    >= 2.577       17      10      0.588   0.244 0.345
+      flux_size       <= 38        9       3      0.333   0.073 0.120
+      grad_norm <= 0.004009       60       5      0.083   0.122 0.099
+
+  at least 80% recall
+        feature       rule  flagged  caught  precision  recall    f1
+        log10_V   >= -5.16      106      33      0.311   0.805 0.449
+        log10_G  >= -3.075      274      33      0.120   0.805 0.210
+       log10_F2  >= -3.531      226      33      0.146   0.805 0.247
+     log10_expK  <= -2.001      454      33      0.073   0.805 0.133
+log10_max_coord  >= 0.3922      616      33      0.054   0.805 0.100
+   log10_cond_J   >= 2.019      505      33      0.065   0.805 0.121
+           taui  >= 0.4739      504      33      0.065   0.805 0.121
+     lcs_margin >= 0.04383      808      33      0.041   0.805 0.078
+      flux_size     <= 238      677      33      0.049   0.805 0.092
+      grad_norm <= 0.03433      709      33      0.047   0.805 0.088
+
+  Extra, outside the ten features
+    feature fails_when   auc   low  high
+newton_step       high 0.990 0.974 1.000
+      bound       high 0.934 0.908 0.955
+    feature            chosen        rule  flagged  caught  precision  recall    f1
+newton_step           best F1 >= 0.008882       38      38      1.000   0.927 0.962
+newton_step        80% recall  >= 0.01123       33      33      1.000   0.805 0.892
+      bound           best F1    >= 0.185       46      18      0.391   0.439 0.414
+      bound        80% recall  >= 0.04998      129      33      0.256   0.805 0.388
+newton_step delta (not tuned)     >= 0.01       37      37      1.000   0.902   NaN
+
+  Not tuned: newton_step >= delta, or the step ends below Im Z = 1
+  flagged 41, caught 41 of 41, false alarms 0
+step >= delta          False       True       
+leaves region          False True  False True 
+verdict                                       
+out of region              0     4     0     1
+proved, moved              0     0    30     0
+proved, within delta     959     0     0     0
+ruled out within delta     0     0     4     1
+runaway                    0     0     1     0
+
+3. Logistic regression (exploratory), 5-fold CV x 20, L2 = 1
+  model AUC       0.954 (sd over repeats 0.003)
+  log10_V alone  0.926 (sd 0.001), same folds
+  difference      +0.028; model ahead in 20 of 20 repeats
+  weights on all rows (standardised features)
+log10_V            1.894
+log10_max_coord   -1.237
+log10_cond_J       1.205
+log10_G            1.070
+grad_norm         -0.920
+lcs_margin         0.251
+log10_F2           0.242
+taui               0.181
+log10_expK        -0.177
+flux_size          0.067
+
+4. Conditioning check on 989 proved rows (2-norm distance)
+  Spearman correlation of distance moved with the bound: 0.649
+  distance <= bound: 100.0%
+  distance <= 10 x bound: 100.0%
+  distance within a factor 10 of the bound: 61.3%
+  distance / bound, quantiles 0, .1, .5, .9, 1: 0.00126, 0.0295, 0.154, 0.525, 0.928
+
+Outcome B: the rows ruled out within delta (value, and percentile among the 1,000)
+  log10_V              -4.64 ( 98%)      -4.52 (100%)      -4.72 ( 97%)      -4.89 ( 94%)      -4.62 ( 99%)
+  log10_expK           -1.98 ( 46%)      -1.07 ( 93%)      -2.54 ( 26%)      -1.66 ( 61%)      -2.86 ( 16%)
+  log10_G              -2.67 ( 85%)      -3.46 ( 60%)      -2.18 ( 91%)      -3.23 ( 68%)      -1.76 ( 95%)
+  log10_F2             -3.35 ( 84%)      -2.17 ( 98%)      -3.75 ( 68%)       -3.4 ( 83%)      -2.66 ( 95%)
+  taui                  1.08 ( 70%)      0.102 ( 11%)       2.45 ( 85%)      0.538 ( 53%)       4.42 ( 92%)
+  lcs_margin          0.0946 ( 38%)      0.173 ( 56%)      0.328 ( 75%)     0.0104 (  6%)      0.189 ( 59%)
+  log10_max_coord       0.16 (  9%)      0.459 ( 49%)      0.614 ( 71%)       0.17 ( 10%)      0.781 ( 84%)
+  log10_cond_J          2.24 ( 60%)        3.3 ( 87%)       2.81 ( 78%)       2.26 ( 61%)        2.6 ( 74%)
+  grad_norm          0.00961 ( 23%)      0.104 ( 98%)    0.00229 (  2%)     0.0141 ( 37%)     0.0147 ( 38%)
+  flux_size              224 ( 57%)        267 ( 90%)         38 (  1%)        122 ( 13%)        125 ( 14%)
+  bound                0.084 ( 91%)       0.55 ( 98%)      0.217 ( 96%)     0.0898 ( 91%)      0.202 ( 96%)
+  newton_step         0.0375 (100%)      0.031 ( 99%)     0.0678 (100%)     0.0275 ( 99%)     0.0326 ( 99%)
+  row                        997229           1289412            574022           1073763            609702

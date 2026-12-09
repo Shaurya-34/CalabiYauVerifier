@@ -1,0 +1,21 @@
+row,verdict_first,reason_first,narrow_first
+101137,"proved, within delta",,"proved, moved"
+114416,"proved, within delta",,"proved, moved"
+401011,"proved, within delta",,"proved, moved"
+484697,"proved, within delta",,"proved, within delta"
+699491,"proved, within delta",,"proved, within delta"
+803883,"proved, within delta",,"proved, within delta"
+1239516,"proved, within delta",,"proved, within delta"
+1244679,"proved, within delta",,"proved, within delta"
+574022,ruled out within delta,,ruled out within delta
+609702,ruled out within delta,,ruled out within delta
+997229,ruled out within delta,,ruled out within delta
+1073763,ruled out within delta,,ruled out within delta
+1289412,ruled out within delta,,ruled out within delta
+39659,out of region,Z2i>=1 violated,out of region
+137607,out of region,Z2i>=1 violated,out of region
+646292,out of region,Z1i>=1 violated,out of region
+652265,out of region,Z1i>=1 violated,out of region
+1246743,out of region,Z1i>=1 violated,out of region
+10721,"proved, moved",,"proved, moved"
+358116,"proved, moved",,"proved, moved"

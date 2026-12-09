@@ -1,0 +1,41 @@
+row,check,seconds
+101137,existence,0.071
+101137,conditions,0.001
+114416,existence,0.068
+114416,conditions,0.002
+401011,existence,0.07
+401011,conditions,0.003
+484697,existence,0.069
+484697,conditions,0.002
+699491,existence,0.069
+699491,conditions,0.002
+803883,existence,0.069
+803883,conditions,0.002
+1239516,existence,0.073
+1239516,conditions,0.001
+1244679,existence,0.07
+1244679,conditions,0.002
+574022,exclusion 1e-3,0.051
+574022,exclusion 1e-2,493.674
+609702,exclusion 1e-3,0.052
+609702,exclusion 1e-2,1076.891
+997229,exclusion 1e-3,0.052
+997229,exclusion 1e-2,128.989
+1073763,exclusion 1e-3,0.052
+1073763,exclusion 1e-2,444.08
+1289412,exclusion 1e-3,1.443
+1289412,exclusion 1e-2,1600.619
+39659,existence,0.167
+39659,conditions,0.002
+137607,existence,0.075
+137607,conditions,0.002
+646292,existence,0.158
+646292,conditions,0.002
+652265,existence,0.071
+652265,conditions,0.002
+1246743,existence,0.067
+1246743,conditions,0.001
+10721,existence,0.066
+10721,conditions,0.001
+358116,existence,0.058
+358116,conditions,0.001

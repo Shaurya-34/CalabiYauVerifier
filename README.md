@@ -54,6 +54,14 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt
 ```
 
 ```powershell
+.venv\Scripts\python.exe -m verifier.check2.run
+```
+
+```powershell
+.venv\Scripts\python.exe -m verifier.analysis.failure
+```
+
+```powershell
 .venv\Scripts\python.exe -m pytest -q
 ```
 
@@ -195,6 +203,13 @@ Choices made here (assumptions):
 - `suspect_G` is `F2 > 1` or `G > 1` (542 rows). `G > 1` alone is 523.
 - The exclusion test also uses the mean value form `F(c) + J(X)(X - c)` as an
   enclosure of `F`, and bisects the coordinate that contributes most to it.
+- Failure analysis choices: AUCs are oriented to be at least 0.5 on the full
+  data and the bootstrap keeps that orientation; "best threshold" means best F1,
+  plus the one that flags fewest rows at 80% recall, both chosen in-sample; the
+  logistic regression has L2 weight 1 (0.5 * |w|^2 on the summed log-loss) and
+  stratified folds; the conditioning check uses the 2-norm distance to the root,
+  to match the 2-norm bound. `log10 V`, `log10 G` and `log10 e^K` are exactly
+  linearly dependent, so the regression weights are not interpretable one by one.
 - Row 21705: Newton failed from the stored point but least squares reached a
   zero, so it was polished from there and proved like the others.
 - Exclusion verdicts exist only for the least-squares "stationary" rows;
@@ -203,6 +218,42 @@ Choices made here (assumptions):
   system was not available.
 - Tamper control: with one flux changed by +1, the old zero is not proved, and
   nothing Newton finds from the stored point is proved within 1e-2 of it.
+
+## Second implementation (`verifier/check2/`)
+
+Re-proves 20 random-group verdicts with code that shares nothing with
+`verifier/equations.py`, `verifier/model.py`, `verifier/krawczyk.py` or
+python-flint: its own parser for the input files, its own differentiation and
+code generation, mpmath endpoint intervals (`iv`; `pi` as `iv.pi`, `zeta(3)` as
+a width-1e-60 interval around a 100-digit value), and its own Krawczyk and
+bisection. It reads the 50-digit roots from `results/m2_newton.parquet` (data).
+It takes the metric from `log(EK)` instead of the `KZZb` file. SymPy is told to
+use pure-Python integers so that it does not use python-flint either.
+
+`results/check2_rows.csv` lists the rows (8 "proved, within delta" and 2
+"proved, moved" drawn with seed 2, all 5 "ruled out", all 5 "out of region");
+`results/check2_verdicts.csv` puts both implementations side by side, and
+`results/check2_timings.csv` has the times (kept apart so that the verdicts
+reproduce byte for byte). All 20 verdicts agree, including the reasons for the
+out-of-region rows and the distances to the stored points.
+
+| check | count | median | longest |
+|---|---|---|---|
+| existence, radius 1e-30 | 15 | 0.07 s | 0.17 s |
+| side conditions | 15 | 0.002 s | 0.003 s |
+| exclusion, 1e-3 box | 5 | 0.05 s | 1.4 s |
+| exclusion, 1e-2 box (depth 28) | 5 | 8 min | 27 min |
+
+All five 1e-2 boxes were fully excluded, well inside the 2-hour budget. Box
+counts differ from the first implementation (3,223 against 2,943 for row 997229,
+40,929 against 30,643 for row 1289412) because the bisection rule is its own.
+
+## Failure analysis (`verifier/analysis/failure.py`)
+
+Random group; "not confirmed" is any verdict other than "proved, within delta"
+at delta = 1e-2 (41 rows). Outputs: `results/failure_features.csv` (features
+and verdicts per row), `results/failure_report.txt` (all tables) and
+`results/failure_figure.png`. The numbers are in the report file.
 
 ## Assumptions and caveats
 
