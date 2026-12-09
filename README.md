@@ -168,19 +168,19 @@ violate `Z1i >= 1` or `Z2i >= 1`. All others satisfy `taui > 0`, `Z1i >= 1`,
 | proved, within delta | 959 | 94.49% - 96.96% | 3 | 230 |
 | proved, moved | 30 | 2.11% - 4.25% | 16 | 130 |
 | out of region | 5 | 0.21% - 1.17% | 0 | 2 |
-| ruled out within delta | 0 | 0.00% - 0.38% | 0 | 0 |
+| ruled out within delta | 5 | 0.21% - 1.17% | 0 | 2 |
 | runaway | 1 | 0.02% - 0.56% | 38 | 156 |
-| undecided | 5 | 0.21% - 1.17% | 21 | 24 |
+| undecided | 0 | 0.00% - 0.38% | 21 | 22 |
 
 What the verdicts do not say: "proved, moved" does not exclude a second zero
 within delta of the stored point, and "runaway" is a label from a local search,
 not a proof.
 
 **Exclusion** (`m3_exclusion.py`), for the 7 rows where least squares settles at
-`|F| > 0`: at the depth limit of 12 all 7 are ruled out within `1e-3` and
-undecided within `1e-2` (78% to 94% of the box excluded). A supplementary run
-to depth 28 rules all 7 out within `1e-2` (at most 31,000 boxes); those results
-are not used in the verdicts. Within `1e-1` they stay undecided at either depth.
+`|F| > 0`: all 7 are ruled out within `1e-3` and `1e-2` (at most 31,000 boxes),
+and stay undecided within `1e-1`. Verdicts use bisection depth 28. The limit
+first asked for was 12, which was too shallow at `1e-2` (78% to 94% of the box
+excluded); the change was decided after seeing both results.
 
 Choices made here (assumptions):
 

@@ -9,7 +9,7 @@ import math
 import pandas as pd
 
 from .krawczyk import DEPTH_LIMIT
-from .m3_exclusion import DEEP_LIMIT, DELTAS
+from .m3_exclusion import DELTAS, VERDICT_DEPTH
 from .model import RESULTS
 
 VERDICTS = ["proved, within delta", "proved, moved", "out of region",
@@ -42,7 +42,7 @@ def verdict(row, delta, proofs, squares, exclusions):
         return "undecided", "no existence proof"
     end = squares.end[row]
     if end == "stationary":
-        e = exclusions.loc[(row, delta, DEPTH_LIMIT)]
+        e = exclusions.loc[(row, delta, VERDICT_DEPTH)]
         if e.verdict == "ruled out":
             return "ruled out within delta", ""
         return "undecided", f"exclusion {e.verdict}, {e.excluded_fraction:.1%} of the box excluded"
@@ -99,7 +99,7 @@ def main():
               pd.crosstab([found.radius, found.bits.astype(int)], found.group).to_string(), ""]
 
     e = exclusions.reset_index()
-    for depth, title in ((DEPTH_LIMIT, "used for verdicts"), (DEEP_LIMIT, "supplementary")):
+    for depth, title in ((VERDICT_DEPTH, "used for verdicts"), (DEPTH_LIMIT, "for comparison")):
         part = e[e.depth_limit == depth]
         lines += [f"Exclusion at depth limit {depth} ({title}): excluded fraction",
                   part.pivot(index="row", columns="delta", values="excluded_fraction")[list(DELTAS)]

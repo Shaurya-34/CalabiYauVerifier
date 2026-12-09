@@ -3,9 +3,9 @@
 For the rows where damped least squares settled at |F| > 0, the box
 stored_k +- delta * max(1, |stored_k|) is bisected.
 
-Verdicts use depth limit 12. A second, supplementary run goes to depth 28 (at
-most MAX_BOXES boxes) to see whether "undecided" only means "too shallow". A
-run stopped by MAX_BOXES reports only what it had excluded by then.
+Verdicts use depth limit 28 (at most MAX_BOXES boxes). The run at depth 12, the
+limit first asked for, is kept for comparison. A run stopped by MAX_BOXES
+reports only what it had excluded by then.
 
 Run from the repository root, after least_squares:
     python -m verifier.m3_exclusion
@@ -22,7 +22,7 @@ from .krawczyk import DEPTH_LIMIT, exclude
 from .model import FLUX_NAMES, RESULTS, X_NAMES, load_dataset
 
 DELTAS = ("1e-3", "1e-2", "1e-1")  # the headline is 1e-2
-DEEP_LIMIT = 28
+VERDICT_DEPTH = 28
 MAX_BOXES = 100_000  # more than the 8191 that depth 12 can produce
 
 
@@ -37,7 +37,7 @@ def box(stored, delta):
     return lo, hi
 
 
-def rule_out(stored, fluxes, delta, depth_limit=DEPTH_LIMIT):
+def rule_out(stored, fluxes, delta, depth_limit=VERDICT_DEPTH):
     lo, hi = box(stored, delta)
     result = exclude(
         lambda v: eq.F_susy(v, fluxes, "arb"),
@@ -70,7 +70,7 @@ def main():
          [int(data[c][row]) for c in FLUX_NAMES])
         for row in squares.row[squares.end == "stationary"]
         for delta in DELTAS
-        for depth in (DEPTH_LIMIT, DEEP_LIMIT)
+        for depth in (DEPTH_LIMIT, VERDICT_DEPTH)
     ]
     with ProcessPoolExecutor(WORKERS) as pool:
         out = pd.DataFrame(pool.map(_task, work))

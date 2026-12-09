@@ -182,7 +182,7 @@ row,group,newton_status,verdict_1e-3,reason_1e-3,verdict_1e-2,reason_1e-2,verdic
 1271901,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006660332030141152
 39879,random,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.01267231204817844
 863745,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001233386338616328
-997229,random,max steps,ruled out within delta,,undecided,"exclusion undecided, 94.2% of the box excluded",undecided,"exclusion undecided, 30.0% of the box excluded",,,
+997229,random,max steps,ruled out within delta,,ruled out within delta,,undecided,"exclusion undecided, 66.2% of the box excluded",,,
 17862,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0017747584232697094
 792962,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007523154131364684
 1231864,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006232332102438014
@@ -444,7 +444,7 @@ row,group,newton_status,verdict_1e-3,reason_1e-3,verdict_1e-2,reason_1e-2,verdic
 20779,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0010882353208633078
 359586,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0034809074686961913
 682797,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006748258631866599
-1289412,random,max steps,ruled out within delta,,undecided,"exclusion undecided, 93.8% of the box excluded",undecided,"exclusion undecided, 32.9% of the box excluded",,,
+1289412,random,max steps,ruled out within delta,,ruled out within delta,,undecided,"exclusion undecided, 24.7% of the box excluded",,,
 574514,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00036542763213225587
 996687,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006026994608353977
 1292383,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.000123656724746308
@@ -484,7 +484,7 @@ row,group,newton_status,verdict_1e-3,reason_1e-3,verdict_1e-2,reason_1e-2,verdic
 921024,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,3.423423310404029e-05
 9574,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00011020389731202055
 1114519,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00022721677829754707
-574022,random,max steps,ruled out within delta,,undecided,"exclusion undecided, 91.3% of the box excluded",undecided,"exclusion undecided, 36.5% of the box excluded",,,
+574022,random,max steps,ruled out within delta,,ruled out within delta,,undecided,"exclusion undecided, 23.8% of the box excluded",,,
 1261770,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0006245203090299878
 74525,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004107935337757771
 656694,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001210498308505572
@@ -892,7 +892,7 @@ row,group,newton_status,verdict_1e-3,reason_1e-3,verdict_1e-2,reason_1e-2,verdic
 1214729,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,5.407354050432749e-05
 332668,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001673153705300858
 1001491,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00019608605444211005
-1073763,random,left region,ruled out within delta,,undecided,"exclusion undecided, 92.3% of the box excluded",undecided,"exclusion undecided, 12.3% of the box excluded",,,
+1073763,random,left region,ruled out within delta,,ruled out within delta,,undecided,"exclusion undecided, 44.4% of the box excluded",,,
 810102,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.004253591515514928
 649194,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00035537532909839855
 1236015,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0032847674852435403
@@ -919,7 +919,7 @@ row,group,newton_status,verdict_1e-3,reason_1e-3,verdict_1e-2,reason_1e-2,verdic
 1275614,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0004148583765556295
 201369,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.001636786293533495
 866544,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0007640855839070794
-609702,random,left region,ruled out within delta,,undecided,"exclusion undecided, 78.4% of the box excluded",undecided,"exclusion undecided, 17.0% of the box excluded",,,
+609702,random,left region,ruled out within delta,,ruled out within delta,,undecided,"exclusion undecided, 4.9% of the box excluded",,,
 1252489,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.00013537176234105816
 363692,random,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.003502787375192163
 1242338,random,converged,"proved, within delta",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0001899070466316933
@@ -1094,7 +1094,7 @@ row,group,newton_status,verdict_1e-3,reason_1e-3,verdict_1e-2,reason_1e-2,verdic
 15846,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.014557976689967842
 15878,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.009177630640984974
 15883,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.018281881213611247
-16024,suspect_G,left region,ruled out within delta,,undecided,"exclusion undecided, 94.0% of the box excluded",undecided,"exclusion undecided, 80.1% of the box excluded",,,
+16024,suspect_G,left region,ruled out within delta,,ruled out within delta,,undecided,"exclusion undecided, 41.7% of the box excluded",,,
 16107,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.03657624761219968
 16110,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02123181594317219
 16698,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.04521423508351547
@@ -1382,7 +1382,7 @@ row,group,newton_status,verdict_1e-3,reason_1e-3,verdict_1e-2,reason_1e-2,verdic
 34376,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.07001781468117335
 34807,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, moved",,1e-30,200.0,0.36264703313048346
 34941,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.05799125829558763
-35026,suspect_G,left region,ruled out within delta,,undecided,"exclusion undecided, 94.0% of the box excluded",undecided,"exclusion undecided, 79.8% of the box excluded",,,
+35026,suspect_G,left region,ruled out within delta,,ruled out within delta,,undecided,"exclusion undecided, 41.6% of the box excluded",,,
 35059,suspect_G,converged,"proved, moved",,"proved, within delta",,"proved, within delta",,1e-30,200.0,0.0066072507545339955
 35105,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.02251211543566763
 35107,suspect_G,converged,"proved, moved",,"proved, moved",,"proved, within delta",,1e-30,200.0,0.021013874811375424
