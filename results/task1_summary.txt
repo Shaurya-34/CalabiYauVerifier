@@ -1,0 +1,72 @@
+Task 1: distances in the paper's metric D_K (arXiv 2610.30273, Eqs. 44-45)
+
+D_K is not a local approximation: the tau part is the exact geodesic
+distance and the Z part is the metric length integrated along the straight
+line from the stored point to the zero (64-point Gauss-Legendre). It is an
+upper bound on the geodesic distance.
+
+Verdicts, random (1000 rows), with 95% Wilson intervals
+                        D_K <= 1e-3 (headline)             D_K <= 1e-2  relative <= 1e-2 (old)
+proved, within delta     759  [73.15%, 78.45%]   970  [95.75%, 97.89%]   959  [94.49%, 96.96%]
+proved, moved            230  [20.50%, 25.71%]    19  [ 1.22%,  2.95%]    30  [ 2.11%,  4.25%]
+out of region              5  [ 0.21%,  1.17%]     5  [ 0.21%,  1.17%]     5  [ 0.21%,  1.17%]
+ruled out within delta     5  [ 0.21%,  1.17%]     5  [ 0.21%,  1.17%]     5  [ 0.21%,  1.17%]
+runaway                    1  [ 0.02%,  0.56%]     1  [ 0.02%,  0.56%]     1  [ 0.02%,  0.56%]
+undecided                  0  [ 0.00%,  0.38%]     0  [ 0.00%,  0.38%]     0  [ 0.00%,  0.38%]
+
+Verdicts, suspect (78 rows)
+                       D_K <= 1e-3 (headline) D_K <= 1e-2 relative <= 1e-2 (old)
+proved, within delta                        0           3                      3
+proved, moved                              19          16                     16
+out of region                               0           0                      0
+ruled out within delta                      0           0                      0
+runaway                                    38          38                     38
+undecided                                  21          21                     21
+
+Verdicts, suspect_G (542 rows)
+                       D_K <= 1e-3 (headline) D_K <= 1e-2 relative <= 1e-2 (old)
+proved, within delta                       61         275                    230
+proved, moved                             299          85                    130
+out of region                               2           2                      2
+ruled out within delta                      2           0                      2
+runaway                                   156         156                    156
+undecided                                  22          24                     22
+
+Rows that change category compared with the 1% relative-coordinate rule
+  D_K <= 1e-3, random: 200 of 1000
+      proved, within delta -> proved, moved: 200
+  D_K <= 1e-3, suspect: 3 of 78
+      proved, within delta -> proved, moved: 3
+  D_K <= 1e-3, suspect_G: 171 of 542
+      proved, moved -> proved, within delta: 1
+      proved, within delta -> proved, moved: 170
+  D_K <= 1e-2, random: 13 of 1000
+      proved, moved -> proved, within delta: 12
+      proved, within delta -> proved, moved: 1
+  D_K <= 1e-2, suspect: 0 of 78
+  D_K <= 1e-2, suspect_G: 49 of 542
+      proved, moved -> proved, within delta: 46
+      proved, within delta -> proved, moved: 1
+      ruled out within delta -> undecided: 2
+
+D_K / relative distance, random proved rows, quantiles 0, .1, .5, .9, 1: 0.0563, 0.354, 0.815, 1.41, 2.67
+
+Exclusion on the D_K ball (depth 28)
+    row delta  ruled_out  excluded_fraction  boxes
+ 997229  1e-3       True           1.000000     15
+ 997229  1e-2       True           1.000000   9487
+1289412  1e-3       True           1.000000     63
+1289412  1e-2       True           1.000000  44145
+ 574022  1e-3       True           1.000000     53
+ 574022  1e-2       True           1.000000  97983
+1073763  1e-3       True           1.000000     79
+1073763  1e-2       True           1.000000  12851
+ 609702  1e-3       True           1.000000     15
+ 609702  1e-2       True           1.000000  96231
+  16024  1e-3       True           1.000000    809
+  16024  1e-2      False           0.999961 207723
+  35026  1e-3       True           1.000000    831
+  35026  1e-2      False           0.999960 209367
+
+Confirmed fraction of the random 1,000 at D_K <= 1e-3: 75.9% (below the 80% stop line).
+The task text asked to stop here in that case; you then chose to run all four.

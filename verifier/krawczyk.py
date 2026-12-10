@@ -129,10 +129,13 @@ def _split_coordinate(jacobian, width, initial):
     return int(np.argmax(score))
 
 
-def exclude(F, J, J_float, lo, hi, depth_limit=DEPTH_LIMIT, max_boxes=None, bits=START_BITS):
+def exclude(F, J, J_float, lo, hi, depth_limit=DEPTH_LIMIT, max_boxes=None, bits=START_BITS,
+            outside=None):
     """Bisect the box [lo, hi] (exact fmpq ends) trying to show it has no zero.
 
     F, J act on balls; J_float on floats (only steers Y and the bisection).
+    If only part of the box matters, outside(low, high) says that a sub-box lies
+    wholly outside that part; such a sub-box counts as excluded.
     Returns excluded (fraction of the volume), boxes (number examined) and
     root_found (some sub-box was PROVED to hold a zero). Stopping at max_boxes
     leaves the rest of the volume undecided.
@@ -144,6 +147,9 @@ def exclude(F, J, J_float, lo, hi, depth_limit=DEPTH_LIMIT, max_boxes=None, bits
         while stack and boxes != max_boxes:
             low, high, depth = stack.pop()
             boxes += 1
+            if outside is not None and outside(low, high):
+                excluded += flint.fmpq(1, 2**depth)
+                continue
             X = [flint.arb(l).union(flint.arb(h)) for l, h in zip(low, high)]
             verdict = _box_verdict(F, J, J_float, X)
             if verdict == "ruled out":

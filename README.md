@@ -255,6 +255,28 @@ at delta = 1e-2 (41 rows). Outputs: `results/failure_features.csv` (features
 and verdicts per row), `results/failure_report.txt` (all tables) and
 `results/failure_figure.png`. The numbers are in the report file.
 
+## Distances in the paper's metric (Task 1)
+
+`verifier/dk.py` implements `D_K` (arXiv 2610.30273, Eqs. 44-45; the equations
+are quoted in the module). It is not a local approximation: the `tau` part is the
+exact geodesic distance and the `Z` part is integrated along the straight line.
+`verifier/task1_dk.py` redoes the verdicts with `D_K <= 1e-3` (headline, the
+paper's duplicate threshold) and `1e-2`; the old rule (relative coordinates,
+1e-2) stays as a sensitivity column. Results: `results/task1_summary.txt`,
+`task1_verdicts.csv`, `task1_exclusion.parquet`, `dk_vs_rel.png`.
+
+On the random 1,000 the confirmed count is 759 under `D_K <= 1e-3`, against 959
+under the old rule.
+
+```powershell
+.venv\Scripts\python.exe -m verifier.task1_dk
+```
+
+"Ruled out" under `D_K` is a proof on a region that contains the whole `D_K`
+ball (`dk.ball`), not on the old coordinate box.
+
+Assumption: `K_{i jbar}` is the inverse of the `KZZb` file's matrix.
+
 ## Assumptions and caveats
 
 - The two entries of `DZW` are `(D_Z1 W, D_Z2 W)`, in that order.
