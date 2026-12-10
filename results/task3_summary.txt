@@ -1,0 +1,38 @@
+Task 3: does the V objective drive the optimiser into the loophole?
+
+Same 50 flux tuples (seed 6), same 10 start points each (seed 7), same SLSQP
+settings; only the minimised function differs. Wilson intervals treat endpoints
+as independent, which they are not quite: use the bootstrap lines for the
+comparison.
+
+e^K 10th percentile over the whole dataset: 0.00109
+
+                                                              A: |V|                      B: |F|^2
+runs                                                             500                           500
+solver success                                                   440                           378
+endpoints (accepted, deduplicated)                               248                           110
+  of which Im Z >= 1                                             231                            54
+SUSY-accepted (Im Z >= 1, V < 10^-4.5)                           141                            53
+of the SUSY-accepted:                                                                             
+  confirmed (D_K <= 1e-3)                119   84.4%  [77.5%, 89.5%]    52   98.1%  [90.1%, 99.7%]
+  proved, moved                            11    7.8%  [4.4%, 13.4%]       0    0.0%  [0.0%, 6.8%]
+  out of region                              0    0.0%  [0.0%, 2.7%]       0    0.0%  [0.0%, 6.8%]
+  runaway                                   9    6.4%  [3.4%, 11.7%]       1    1.9%  [0.3%, 9.9%]
+  ruled out within 1e-3                      0    0.0%  [0.0%, 2.7%]       0    0.0%  [0.0%, 6.8%]
+  undecided                                  2    1.4%  [0.4%, 5.0%]       0    0.0%  [0.0%, 6.8%]
+  loophole (e^K < p10 and |F|^2 > 1)       13    9.2%  [5.5%, 15.1%]       0    0.0%  [0.0%, 6.8%]
+median |F|^2                                                 7.5e-05                      7.52e-07
+optimiser time, s                                                 39                            31
+ladder time, s                                                    17                             3
+
+All 50 flux tuples
+  fraction of SUSY-accepted endpoints not confirmed, A minus B: +13.7%  [+4.0%, +26.3%] -> A is higher
+  fraction of SUSY-accepted endpoints loophole, A minus B: +9.2%  [+2.4%, +19.6%] -> A is higher
+Without the 15 tuples chosen for having a loophole row (those favour finding it)
+  fraction of SUSY-accepted endpoints not confirmed, A minus B: +5.7%  [+0.0%, +14.7%] -> no difference detected
+  fraction of SUSY-accepted endpoints loophole, A minus B: +0.0%  [+0.0%, +0.0%] -> no difference detected
+
+By how the flux tuple was chosen (SUSY-accepted / confirmed / loophole)
+  confirmed  A 123 / 116 / 0    B 52 / 52 / 0
+  loophole   A 18 / 3 / 13    B 1 / 0 / 0
+  uniform    A 0 / 0 / 0    B 0 / 0 / 0

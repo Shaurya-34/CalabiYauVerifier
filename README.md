@@ -299,6 +299,40 @@ ten times looser than that rule. The `D_K` variant of the screen (column
 `flagged_dk`, an addition) made no mistake on the 400 rows. Per-row results for
 all SUSY rows: `results/screen_all.parquet`; tables: `results/task2_summary.txt`.
 
+## Two objectives (Task 3)
+
+```powershell
+.venv\Scripts\python.exe -m verifier.task3_two_objectives
+```
+
+Does minimising `|V|` drive the optimiser into points where `V` is small only
+because `e^K` is small? 50 flux tuples, the same 10 starts for each objective,
+the scan's SLSQP settings; every SUSY-accepted endpoint goes through the ladder.
+
+| | `abs(V)` (scan) | `abs(F_susy)^2` |
+|---|---|---|
+| SUSY-accepted endpoints | 141 | 53 |
+| confirmed (`D_K <= 1e-3`) | 119 (84%) | 52 (98%) |
+| loophole (`e^K` below p10, `abs(F)^2 > 1`) | 13 | 0 |
+
+Yes: the `V` objective is not confirmed more often, by 14 points (95% bootstrap
+over flux tuples: 4 to 26). All 13 loophole endpoints are on the 15 tuples chosen
+because the scan had a loophole row there; without those tuples the gap is 6
+points (0 to 15), which is not a clear difference. `V` also finds more than twice
+as many confirmed zeros. Full table: `results/task3_summary.txt`.
+
+Choices made here (assumptions):
+
+- The 0.1 gradient limit is applied to each objective's own gradient. `|F|^2` is
+  on a much larger scale than `V`, so the limit is stricter for it.
+- A non-finite objective or gradient is never accepted (the scan's zero-gradient
+  fallback can accept one; the paper's later selection removes them).
+- The scan's duplicate rounding is applied; its Hessian test is not.
+- "Confirmed row" tuples come from the random group, "loophole" tuples from the
+  78 rows with `F2 > 1`; the `e^K` 10th percentile is over all 1,296,633 rows.
+- SciPy 1.17's SLSQP ignores array strides, so the gradient passed to it must be
+  contiguous. A first run had this wrong; there is a test for it now.
+
 ## Assumptions and caveats
 
 - The two entries of `DZW` are `(D_Z1 W, D_Z2 W)`, in that order.
