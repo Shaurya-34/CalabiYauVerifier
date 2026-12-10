@@ -3,3 +3,4 @@ ext/
 __pycache__/
 .pytest_cache/
 .venv-analysis/
+results/task4_work/

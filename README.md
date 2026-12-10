@@ -5,8 +5,9 @@ Audits the Type IIB flux vacua dataset published at
 
 ## Rerun everything (PowerShell, from the repository root)
 
-The upstream repository is data only: its scripts are never run or imported.
-It is not committed here. Results were produced from upstream commit
+The upstream repository is data only: the verifier never runs or imports its
+scripts. The one exception is Task 4, which runs their classifier in its own
+environment. It is not committed here. Results were produced from upstream commit
 `b6f958311d3032c56da0054c2333f8ba7af373fe`.
 
 ```powershell
@@ -332,6 +333,38 @@ Choices made here (assumptions):
   78 rows with `F2 > 1`; the `e^K` 10th percentile is over all 1,296,633 rows.
 - SciPy 1.17's SLSQP ignores array strides, so the gradient passed to it must be
   contiguous. A first run had this wrong; there is a test for it now.
+
+## Do the paper's own results change? (Task 4)
+
+```powershell
+uv venv --python 3.11 .venv-analysis
+```
+
+```powershell
+uv pip install --python .venv-analysis\Scripts\python.exe -r ext\FluxVacuaSearch\requirements-analysis.txt
+```
+
+```powershell
+.venv\Scripts\python.exe -m verifier.task4_labels
+```
+
+Their classifier reproduces at 47.32% (paper: 47.2%). Then every SUSY row that
+the Task 2 screen flags loses its label (127,241 to 123,889), and the same
+quantities are recomputed. **These results change**, by little in the bulk:
+
+| quantity | original | corrected |
+|---|---|---|
+| SUSY rows recovered in the top 5% | 47.32% | 48.46% |
+| share of the top 5% that is SUSY | 92.9% | 92.5% |
+| overall SUSY fraction | 9.81% | 9.56% |
+| largest `taui` / `Z1i` / `Z2i` (Table 3) | 1720 / 634 / 1590 | 179 / 24 / 47 |
+
+The rise in recall comes from having fewer SUSY rows, not from a better
+classifier. 15 of the 18 quartiles in Table 3, and 124 of 166 per-flux
+fractions, move by more than one standard error; the extreme values in Table 3
+all came from flagged rows. The proxy itself removes about 17 good rows. Under
+`D_K <= 1e-3` it keeps about 31,000 rows that are not confirmed; under the old
+1e-2 rule, none were found in the sample. Details: `results/task4_summary.txt`.
 
 ## Assumptions and caveats
 

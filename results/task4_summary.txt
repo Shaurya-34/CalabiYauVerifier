@@ -1,0 +1,78 @@
+Task 4: do the paper's results change with corrected SUSY labels?
+
+1. Reproduction
+  their script, unchanged: top 5% recovers 47.3226% of SUSY test rows (paper: 47.2%)
+  their saved result file: 47.1948%; the gap of +0.13 points is within one sampling error.
+  Same test rows and positives, so it arises in the model fit; their README
+  warns of platform differences (cause not verified).
+  our refit with original labels: 47.3226%
+  their Table 3 recomputed from the data: largest relative gap to their file 0.0e+00
+  their per-flux SUSY fractions recomputed: largest gap 0.0e+00
+
+2. Corrected labels: a SUSY row loses the label if the Task 2 screen flags it
+  SUSY rows: 127,241 -> 123,889 (-3,352)
+  errors the proxy itself makes (from the 400 proved rows):
+  if 'truly SUSY' means confirmed at D_K <= 1e-3:
+    good rows the proxy removes:      17  [3, 93]
+    bad rows the proxy keeps   :  30,972  [24,168, 38,943]
+    label errors, corrected    :  30,989  [24,185, 38,961]
+    label errors, original     :  34,307  [27,503, 42,279]
+  if 'truly SUSY' means confirmed at relative <= 1e-2:
+    good rows the proxy removes:      17  [3, 93]
+    bad rows the proxy keeps   :       0  [0, 2,335]
+    label errors, corrected    :      17  [3, 2,353]
+    label errors, original     :   3,335  [3,259, 5,670]
+
+3. Their classifier, same features, split and settings
+   recall = share of SUSY test rows found in the top-ranked 5%
+  trained on original                       judged against original                       recall 47.32% (se 0.24%)  AUC 0.9911  top-5% precision 92.9%
+  trained on corrected (screen)             judged against corrected (screen)             recall 48.46% (se 0.25%)  AUC 0.9910  top-5% precision 92.5%  change +1.14% [+0.98%, +1.27%]
+  trained on original                       judged against corrected (screen)             recall 48.40% (se 0.25%)  AUC 0.9907  top-5% precision 92.4%  change +1.07% [+0.98%, +1.16%]
+  trained on corrected (D_K screen, extra)  judged against corrected (D_K screen, extra)  recall 57.55% (se 0.30%)  AUC 0.9871  top-5% precision 86.5%  change +10.22% [+9.89%, +10.55%]
+  trained on original                       judged against corrected (D_K screen, extra)  recall 55.04% (se 0.28%)  AUC 0.9850  top-5% precision 82.8%  change +7.72% [+7.39%, +7.99%]
+
+4a. Table 3 (SUSY moduli): quartiles and medians that move by more than one
+    bootstrap standard error: 15 of 18 (10 by more than two)
+coordinate statistic  original  corrected  standard_error  errors_moved
+      taur       25%   -1.5968    -1.6041       0.0061895       -1.1697
+      taur       50%   -0.7315   -0.73781       0.0033861       -1.8634
+      taur       75%  -0.18275   -0.19122       0.0025545       -3.3141
+      taui       25%   0.18779    0.18602       0.0008291        -2.134
+      taui       50%   0.47136    0.46485       0.0026018       -2.5004
+      taui       75%    1.4141     1.3953       0.0090236       -2.0854
+       Z1i       25%    1.0907     1.0901      0.00051756       -1.0581
+       Z1i       50%    1.2328     1.2299       0.0011326       -2.5568
+       Z1i       75%    1.5436     1.5303          0.0026       -5.1139
+       Z2r       25%   -1.9474    -1.9619         0.00633       -2.2844
+       Z2r       50%  -0.41856   -0.46464        0.016054       -2.8706
+       Z2r       75%     2.046     2.0652        0.011642        1.6469
+       Z2i       25%    1.1597     1.1585      0.00095552       -1.2499
+       Z2i       50%    1.4475     1.4407       0.0022195       -3.0595
+       Z2i       75%    2.2152     2.1814       0.0077025       -4.3953
+    minima and maxima that change: 6 of 12
+coordinate statistic  original  corrected
+      taui       min 0.0041669  0.0050714
+      taui       max    1719.6     178.81
+       Z1i       min         1          1
+       Z1i       max    633.68     23.572
+       Z2i       min         1          1
+       Z2i       max    1589.9     47.449
+
+4b. SUSY fraction per flux value
+    overall: 9.813% -> 9.555% (-9.9 standard errors)
+    flux values that move by more than one standard error: 124 of 166 (39 by more than two)
+    largest move: n3 = -16, 26.883% -> 24.668%
+    relative change of a fraction, median over flux values: -2.4%
+    (full table: results/task4_flux_rates.csv)
+
+5. Verdict
+  The classification headline: these results change: 47.32% -> 48.46% (sampling standard error 0.24%).
+    But fewer rows count as SUSY (31,810 -> 30,946 in the test set),
+    which by itself raises recall at a fixed 5% budget. The share of the top 5% that
+    is SUSY goes 92.9% -> 92.5%: the classifier is not better.
+  Table 3: these results change: 15 of 18 quartiles move beyond sampling error.
+  SUSY fraction per flux value: these results change: 124 of 166 move beyond sampling error.
+  Overall: these results change.
+
+Assumption: 'sampling error' is one standard error (bootstrap for the recall and
+the quartiles, binomial for the fractions).
