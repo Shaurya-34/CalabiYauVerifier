@@ -277,6 +277,28 @@ ball (`dk.ball`), not on the old coordinate box.
 
 Assumption: `K_{i jbar}` is the inverse of the `KZZb` file's matrix.
 
+## A cheap screen on every row (Task 2)
+
+```powershell
+.venv\Scripts\python.exe -m verifier.task2_screen
+```
+
+One float64 Newton step at each stored point; a row is flagged if the step moves
+a coordinate by more than 1e-2 (relative), lands below `Im Z = 1`, or is not
+finite. 3,352 of the 127,241 SUSY rows are flagged (2.63%). 200 flagged and 200
+unflagged rows then go through the full ladder (`verifier/ladder.py`).
+
+| not confirmed | `D_K <= 1e-3` | relative 1e-2 (old) |
+|---|---|---|
+| flagged rows | 199 of 200 | 199 of 200 |
+| unflagged rows | 50 of 200 | 0 of 200 |
+
+So the screen is precise under both rules, but under `D_K <= 1e-3` it misses a
+quarter of the rows it passes, all of them "proved, moved": its 1e-2 limit is
+ten times looser than that rule. The `D_K` variant of the screen (column
+`flagged_dk`, an addition) made no mistake on the 400 rows. Per-row results for
+all SUSY rows: `results/screen_all.parquet`; tables: `results/task2_summary.txt`.
+
 ## Assumptions and caveats
 
 - The two entries of `DZW` are `(D_Z1 W, D_Z2 W)`, in that order.

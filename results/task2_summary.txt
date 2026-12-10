@@ -1,0 +1,44 @@
+Task 2: one-step float64 Newton screen, then proofs on a stratified sample
+
+SUSY rows: 127,241
+  flagged:   3,352 (2.63%)
+  unflagged: 123,889
+  flagged by the D_K <= 1e-3 variant of the screen: 29,759 (23.39%)
+Non-SUSY rows (no proofs): 1,164,621 of 1,169,392 flagged (99.59%); D_K variant 1,169,263
+
+Sample: 200 flagged and 200 unflagged rows, seed 5. 'Not confirmed' is any verdict other than 'proved, within delta'.
+
+Distance rule D_K <= 1e-3 (headline)
+  flagged rows, not confirmed (precision of the screen): 199/200 =  99.5%  [97.2%, 99.9%]
+  unflagged rows, not confirmed (miss rate)           :  50/200 =  25.0%  [19.5%, 31.4%]
+  Implied counts over all SUSY rows
+               verdict  flagged sample  unflagged sample dataset estimate    95% interval  share
+  proved, within delta               1               150           92,934 84,962 - 99,738 73.04%
+         proved, moved             152                50           33,520 26,713 - 41,493 26.34%
+         out of region              13                 0              218     129 - 2,557  0.17%
+ruled out within delta              20                 0              335     220 - 2,676  0.26%
+               runaway              13                 0              218     129 - 2,557  0.17%
+             undecided               1                 0               17       3 - 2,353  0.01%
+         not confirmed             199                50           34,307 27,503 - 42,279 26.96%
+
+Distance rule relative <= 1e-2 (old rule, sensitivity)
+  flagged rows, not confirmed (precision of the screen): 199/200 =  99.5%  [97.2%, 99.9%]
+  unflagged rows, not confirmed (miss rate)           :   0/200 =   0.0%  [0.0%, 1.9%]
+  Implied counts over all SUSY rows
+               verdict  flagged sample  unflagged sample dataset estimate      95% interval  share
+  proved, within delta               1               200          123,906 121,571 - 123,982 97.38%
+         proved, moved             152                 0            2,548     2,334 - 4,889  2.00%
+         out of region              13                 0              218       129 - 2,557  0.17%
+ruled out within delta              17                 0              285       180 - 2,625  0.22%
+               runaway              13                 0              218       129 - 2,557  0.17%
+             undecided               4                 0               67        26 - 2,404  0.05%
+         not confirmed             199                 0            3,335     3,259 - 5,670  2.62%
+
+D_K variant of the screen, judged by D_K <= 1e-3 on the same 400 rows
+(rates are weighted to the whole dataset; the sample was not drawn for it)
+  flags 249 sampled rows, wrong on 0: precision 100.0%
+  passes 151 sampled rows, wrong on 0: miss rate 0.0%
+  It is nearly the same measurement as the proof: one Newton step already
+  estimates the distance to the zero well.
+
+Ladder time: 8 CPU-minutes, longest row 1.4 min
