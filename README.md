@@ -66,6 +66,9 @@ uv pip install --python .venv\Scripts\python.exe -r requirements.txt
 .venv\Scripts\python.exe -m pytest -q
 ```
 
+The four later tasks (sections below) have their own commands, and a plain
+summary is in `results/summary_tasks1to4.txt`.
+
 Run them in this order: each step reads the results of the ones before it.
 
 `--depth 1` fetches whatever is newest upstream. If it is no longer the commit
@@ -361,8 +364,9 @@ quantities are recomputed. **These results change**, by little in the bulk:
 
 The rise in recall comes from having fewer SUSY rows, not from a better
 classifier. 15 of the 18 quartiles in Table 3, and 124 of 166 per-flux
-fractions, move by more than one standard error; the extreme values in Table 3
-all came from flagged rows. The proxy itself removes about 17 good rows. Under
+fractions, move by more than one standard error. The extreme values in Table 3
+all came from flagged rows, and the ladder confirms none of those rows (rows
+31348 and 24755 run away; 26649 and 2910 are undecided). The proxy itself removes about 17 good rows. Under
 `D_K <= 1e-3` it keeps about 31,000 rows that are not confirmed; under the old
 1e-2 rule, none were found in the sample. Details: `results/task4_summary.txt`.
 

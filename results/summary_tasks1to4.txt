@@ -1,0 +1,91 @@
+Tasks 1-4, headline numbers
+===========================
+
+"Confirmed" means: there is a proved zero of the SUSY equations within the
+distance limit of the stored point, inside the physical region.
+
+
+Task 1. Distances in the paper's own metric
+-------------------------------------------
+The paper treats two solutions as the same if their Kahler distance D_K is at
+most 0.001. Using that as the limit:
+
+  Of 1,000 random SUSY rows, 759 are confirmed (75.9%, 95% interval 73% to 78%).
+  With the old rule (coordinates within 1%) it was 959.
+  With D_K <= 0.01 it is 970.
+
+200 rows change category, all the same way: a zero exists nearby, but farther
+than 0.001 from the stored point. The stored points are less accurate than the
+paper's own duplicate threshold.
+
+75.9% is below the 80% line at which you first said to stop. You then chose to
+run all four tasks.
+
+
+Task 2. A cheap check on every SUSY row
+---------------------------------------
+One ordinary-precision Newton step, flagging a row if it moves more than 1%.
+
+  3,352 of 127,241 SUSY rows are flagged (2.6%).
+  Flagged rows really are bad: 199 of 200 sampled are not confirmed.
+  Unflagged rows, with D_K <= 0.001: 50 of 200 are still not confirmed (25%),
+  all because the zero is a bit farther than 0.001. With the old 1% rule: 0 of 200.
+
+Estimated for all 127,241 SUSY rows (D_K <= 0.001):
+  confirmed                     about 93,000  (73%)
+  zero exists, but farther      about 34,000  (26%)
+  everything else (no zero nearby, outside the physical region, running off to
+  infinity, or undecided):      about    800  (0.6%)
+With the old 1% rule about 3,300 rows (2.6%) are not confirmed.
+
+Of the 1,169,392 non-SUSY rows, 99.6% are flagged, as they should be.
+
+
+Task 3. Does minimising V produce fake vacua?
+---------------------------------------------
+Same flux choices and start points, two functions to minimise.
+
+                                  minimise |V|       minimise |F|^2
+  endpoints that pass as SUSY          141                 53
+  of those, confirmed               119 (84%)          52 (98%)
+  of those, loophole points          13 (9%)            0
+
+Yes, minimising |V| does this: its share of unconfirmed endpoints is 14 points
+higher (95% interval 4 to 26).
+
+Two limits on that:
+  All 13 loophole points are on flux choices that were picked because the
+  original scan had already found a loophole point there. On the other 35
+  choices there were none, and the gap (6 points, interval 0 to 15) is not clear.
+  |V| also finds more than twice as many confirmed solutions.
+
+
+Task 4. Do the paper's own results change?
+------------------------------------------
+Their classifier reproduces: 47.3% against the paper's 47.2%.
+Then the 3,352 flagged rows lose their SUSY label.
+
+THESE RESULTS CHANGE, but by little, and the paper's picture holds.
+
+  SUSY rows recovered in the top 5%:      47.3% -> 48.5%
+  share of the top 5% that is SUSY:       92.9% -> 92.5%
+  The first number rises only because there are fewer SUSY rows to find. The
+  classifier is not better or worse.
+
+  Overall SUSY fraction:                  9.81% -> 9.56%
+  Fraction per flux value:                124 of 166 move by more than their
+                                          sampling error, typically by -2%.
+  Table 3 quartiles and medians:          15 of 18 move by more than their
+                                          sampling error, but only slightly.
+  Table 3 largest values:                 Im tau 1720 -> 179
+                                          Im Z1   634 -> 24
+                                          Im Z2  1590 -> 47
+  None of the rows holding the paper's extreme values can be confirmed as a
+  solution: checked one by one, two run off to infinity and two (including the
+  smallest Im tau) are undecided. That is not a proof that no solution exists.
+
+Caveat: the correction uses the cheap check, which is lenient. Judged by
+D_K <= 0.001 it still keeps about 31,000 rows that are not confirmed. Removing
+those too (using the stricter version of the check) leaves 92.9% -> 86.5% for the
+share of the top 5% that is SUSY, so under that standard the classifier looks
+noticeably worse.
