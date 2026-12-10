@@ -1,0 +1,82 @@
+Experiment 1, Stage 2: power check
+==================================
+
+2,000 flux choices drawn uniformly (seed 10), the scan's setup: SLSQP on |V|,
+10 starts, scan acceptance. Definitions in experiments/exp1/PREREG.md.
+
+Flux choices with at least one ... (95% Wilson interval)
+  scan-accepted endpoint              1317 of 2000   65.85%  [63.74%, 67.90%]
+  accepted SUSY endpoint                10 of 2000    0.50%  [0.27%, 0.92%]
+  loophole endpoint                      0 of 2000    0.00%  [0.00%, 0.19%]
+  screen-flagged SUSY endpoint           0 of 2000    0.00%  [0.00%, 0.19%]
+  SUSY endpoint passing the screen      10 of 2000    0.50%  [0.27%, 0.92%]
+
+Endpoints: 20,000 runs, 3,064 scan-accepted, 67 SUSY, 0 loophole, 0 flagged.
+Wall-clock per flux choice: 0.42 s on one worker (median 0.40); 0.062 s with 8 workers (124 s in total).
+Evaluations per uncapped restart: median 108, 54.8% above Stage 3's cap of 100.
+
+The existing dataset, for comparison (the scan itself, all flux tuples):
+  tuples with a SUSY row      0.2672%
+  tuples with a loophole row  0.00021%
+
+Flux choices with an endpoint passing Stage 3's V test at 10^-4.5
+  S = 1e2      8 of 2000    0.40%  [0.20%, 0.79%]
+  S = 1e3     10 of 2000    0.50%  [0.27%, 0.92%]  (uncapped restarts)
+
+Cost per flux choice, one worker, mean of 64 flux choices (seconds)
+           slsqp V  slsqp F  cma V  cma F  baseline
+S = 1e+02   0.0284   0.0345 0.0261 0.0252  0.000243
+S = 1e+03    0.286    0.336  0.213  0.201   0.00243
+S = 1e+04     2.77     3.38   1.23  0.576    0.0243
+S = 1e+05     27.7     33.8   1.23  0.706     0.243
+  (SLSQP at 1e5 is 10 x the measured 1e4)
+
+Evaluations actually used per flux choice (mean)
+           slsqp V  slsqp F  cma V  cma F
+S = 1e+02       85       97    100    100
+S = 1e+03      871      973  1,000  1,000
+S = 1e+04    8,629    9,766  5,489  2,890
+S = 1e+05   86,291   97,663  5,489  3,550
+  SLSQP restarts stopped by the cap: V 53.7%, F 83.8%
+
+Ground truth (50-digit Newton on every accepted endpoint)
+  0.03 s per endpoint (74 timed); 0.370% of restarts pass the loosest V test
+  baseline: 0.00% of 6,400,000 random points pass the loosest V test
+
+Sizing
+------
+N for 30 expected flux choices with a loophole endpoint:
+  pilot: 0 found in 2,000, so only N >= 15,650 can be said
+  dataset rate (64 in 30,770,178):  N = 14,423,521
+  at that N, all arms up to S = 1e3 alone would take 521 hours.
+  The target cannot be met with uniform sampling.
+
+Hours for all arms with 8 workers, running up to each level
+           N = 20,000  N = 100,000
+S = 1e+02         0.1          0.4
+S = 1e+03         0.7          3.6
+S = 1e+04         5.6         27.8
+S = 1e+05        44.3        221.7
+
+Reduced designs
+  design                    hours  hours with  flux choices with     expected loophole  smallest slope
+                                    change 2   an accepted endpoint  flux choices       gap detectable
+  A: N = 100,000, S <= 1e4   27.8     35.9      about  500            0.21               6 points per decade
+  B: N = 20,000, S <= 1e5    44.3     71.7      about  100            0.04               8 points per decade
+  C: N = 20,000, S <= 1e4     5.6      7.2      about  100            0.04               13 points per decade
+
+Problems found in the pre-registered design (PREREG.md is left unchanged)
+1. The SLSQP curve is flat by construction. S only adds restarts, each
+   restart is an independent copy of the same 100-evaluation run, and every
+   endpoint counts, so the expected false-pass rate is the same at every S.
+   The primary statistic would come out near 0 whatever the truth is.
+   Proposed change: at strength S each flux choice gives ONE endpoint per
+   arm, the lowest-objective one with Im Z >= 1 among its S / 100 restarts.
+2. One CMA-ES run stops by its own rules, after 5,489 (V) and 3,550 (F) evaluations
+   on average, so its curve cannot change much above S = 1e4.
+   Proposed change: restart it until S is used, keep the best point.
+3. The baseline accepts nothing, so it has no false-pass rate to plot.
+   Proposed change: report it as 0 accepted, without a band.
+4. The 100-evaluation cap stops 54% of V restarts and 84% of F restarts before
+   they finish. It is kept as registered, but it handicaps the F arm more.
+

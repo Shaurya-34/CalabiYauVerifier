@@ -396,6 +396,19 @@ points it still merges 19,906 of 1,296,633 rows. The pair count jumps exactly at
 neighbouring groups can be closer than the limit. Details:
 `results/task5_summary.txt`.
 
+## Experiment 1: do stronger optimisers game the V test?
+
+Pre-registered in `experiments/exp1/PREREG.md`. Stages 1 (pre-registration) and
+2 (power check) are done; the sweep has not been run.
+
+```powershell
+.venv\Scripts\python.exe -m experiments.exp1.pilot
+```
+
+On 2,000 uniformly drawn flux choices, 10 have an accepted SUSY endpoint and
+none a loophole endpoint. Details, sizing and four problems found in the
+registered design: `results/exp1/pilot_report.txt`.
+
 ## Assumptions and caveats
 
 - The two entries of `DZW` are `(D_Z1 W, D_Z2 W)`, in that order.

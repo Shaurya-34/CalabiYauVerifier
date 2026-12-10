@@ -7,6 +7,7 @@ mpmath==1.3.0
 python-flint==0.9.0
 matplotlib==3.11.2
 scipy==1.17.1
+cma==4.6.0
 pytest==9.2.0
 
 # transitive
