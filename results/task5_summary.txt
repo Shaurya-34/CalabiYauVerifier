@@ -1,0 +1,102 @@
+Task 5: does imprecise positioning inflate the count of distinct vacua?
+=======================================================================
+
+YES. THE COUNT OF DISTINCT SUSY VACUA CHANGES.
+
+  the paper's SUSY solutions                         127,241
+  their duplicate rule applied again, stored points  110,259  (-13.3%)
+  the same rule after polishing the points            79,789  (-37.3%)
+
+  Polishing alone removes 30,470 (27.6% of 110,259). Compared with the paper's
+  127,241, there are 47,452 fewer.
+  Caveat: 737 rows could not be polished and keep their stored point;
+  709 of the 79,789 vacua consist only of such rows.
+  Only SUSY rows were polished, so nothing is claimed about the non-SUSY
+  count or about the SUSY fraction.
+
+Method (assumptions marked in verifier/dedup.py): their repository has no
+code for the Z4 deduplication, so it is rebuilt from Section 4.1: within
+each Z4 flux orbit, groups with every pair at D_K <= 1e-3, one kept per group.
+
+Reproduction on the stored points (all rows): NOT EXACT
+  rows 1,296,633 -> kept 1,276,727   (paper: 1,296,633)
+  Z4 orbits 1,147,948   (paper: 1,147,948)
+  pairs sharing an orbit: 440,303; at D_K <= 1e-3: 23,363; outside the metric's domain: 0
+    same flux                       233,033 pairs, smallest D_K 8.56929e-05, in [1e-3, 2e-3): 32,904
+    flux negated (tau unchanged)     78,589 pairs, smallest D_K 0.000344745, in [1e-3, 2e-3): 2,417
+    flux rotated (tau -> -1/tau)    128,681 pairs, smallest D_K 0.000159817, in [1e-3, 2e-3): 12,498
+  The difference is 19,906 rows (1.5%). Their limit and metric do match ours:
+  the number of pairs jumps exactly at 1e-3, from 2,426 in [0.95e-3, 1e-3) to 3,903 in [1e-3, 1.05e-3).
+  Likely cause (cannot be checked, the removed rows are not published): when
+  every pair in a group must be within 1e-3, the rows kept from two
+  neighbouring groups can still be closer than 1e-3 to each other.
+
+Polishing the 127,241 SUSY rows (stop at |F| < 1e-12)
+  polished 126,504 (99.42%), unpolished 737
+    max steps: 489
+    diverged: 156
+    left region: 92
+  unpolished only because of float64 rounding (last step < 1e-10): 236
+  D_K moved by the polished rows: 50% below 0.00037, 90% below 0.002, 99% below 0.012
+  polished to a point with Im Z1 or Im Z2 < 1: 249
+
+Distinct SUSY vacua
+  stored points    110,259
+  polished points  79,789
+  change           -30,470 (-27.63%)
+  Other choices:
+    one close pair is enough to join a group (single linkage): stored 107,714, polished 79,789
+    rounding-limited rows also count as polished: polished 79,727
+    rows that would move more than D_K = 0.01 keep their stored point: polished 81,160
+  groups formed by merging: 17,812; largest has 25 rows
+  pairs of rows that were separate and are now one: 88,500
+  pairs of rows that were one and are now separate: 6
+  of the merged pairs: same root (polished D_K < 1e-08) 88,476; merely closer than 1e-3 24
+  merged pairs involving an unpolished row: 24
+  merged pairs where a row moved more than D_K = 0.01: 9,366
+
+Per Z4 orbit (orbits with at least one SUSY row)
+  orbits 77,505; orbits whose count drops: 17,518
+                orbits before  orbits after
+vacua in orbit                             
+1                       58989         75464
+2                       11905          1929
+3                        3713            52
+4                        1449            26
+5                         577            17
+6                         296             9
+7                         160             2
+8                         103             3
+9                          71             1
+10                         50             1
+11                         33             1
+12                         24             0
+13                         28             0
+14                         23             0
+15                         17             0
+16                         21             0
+17                         16             0
+18                         12             0
+19                          6             0
+20                          7             0
+21                          1             0
+22                          3             0
+24                          1             0
+  (every orbit: results/task5_orbits.parquet)
+
+Examples: the same root, stored more than 1e-3 apart
+ row_a  row_b  D_K_stored  D_K_polished proof
+ 19799  33675       0.001      4.68e-15  same
+  6049   6050      0.0014      1.17e-14  same
+698594 698595     0.00204      1.32e-15  same
+422368 422369     0.00321      7.02e-16  same
+ 17887  19830     0.00604       2.3e-15  same
+206378 206380       0.176      3.09e-13  same
+  such pairs: 85,758 of the 88,500 merged pairs; stored distance of all merged pairs: median 0.00243, largest 0.176
+
+Proof check (merged pairs involving one of the 1,000 random rows)
+  pairs checked: 1,387 (both rows among the 1,000: 4)
+    same: 1,387
+  random rows with a merge partner: 431 of 1,000
+
+Run time 80 s (polishing 6 s).

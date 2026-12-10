@@ -370,6 +370,32 @@ all came from flagged rows, and the ladder confirms none of those rows (rows
 `D_K <= 1e-3` it keeps about 31,000 rows that are not confirmed; under the old
 1e-2 rule, none were found in the sample. Details: `results/task4_summary.txt`.
 
+## How many distinct SUSY vacua? (Task 5)
+
+```powershell
+.venv\Scripts\python.exe -m verifier.task5_distinct
+```
+
+Every SUSY row is polished with float64 Newton on `F_susy` (at most 20 steps,
+`|F| < 1e-12`; 126,504 of 127,241 converge), then the paper's duplicate rule is
+applied: within each Z4 flux orbit, groups with every pair at `D_K <= 1e-3`.
+
+| | distinct SUSY vacua |
+|---|---|
+| the paper's SUSY solutions | 127,241 |
+| their rule applied again to the stored points | 110,259 |
+| the same rule on the polished points | **79,789** |
+
+The 737 unpolished rows keep their stored point. All 1,387 merged pairs that
+involve one of the 1,000 random rows are proved to be the same root. Their
+repository has no code for this step, so `verifier/dedup.py` rebuilds it from
+Section 4.1; the representative flux, the common frame for `tau` and the greedy
+grouping order are assumptions. The rebuild is **not exact**: on the stored
+points it still merges 19,906 of 1,296,633 rows. The pair count jumps exactly at
+1e-3, so the metric and limit match; the likely cause is that rows kept from
+neighbouring groups can be closer than the limit. Details:
+`results/task5_summary.txt`.
+
 ## Assumptions and caveats
 
 - The two entries of `DZW` are `(D_Z1 W, D_Z2 W)`, in that order.
