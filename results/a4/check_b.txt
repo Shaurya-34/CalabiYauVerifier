@@ -1,0 +1,30 @@
+A4, Check B: one exclusion proof for a block of fluxes
+======================================================
+
+Moduli box: relative radius 1e-2 around the stored point (milestone 3), depth
+28, at most 1,000,000 boxes. One flux component per row (seed 33)
+replaced by value +- half_width. Width 0 is the milestone 3 case.
+
+    row flux  value  half_width       result excluded   boxes  zero_found seconds
+ 574022   n3      1           0 proved empty     100%   10335       False      12
+ 574022   n3      1           1    undecided       0% 1000000       False    3719
+ 574022   n3      1           2    undecided       0% 1000000       False    3727
+ 574022   n3      1           4    undecided       0% 1000000       False    3677
+ 609702   m3     -2           0 proved empty     100%   21345       False      23
+ 609702   m3     -2           1    undecided       0% 1000000       False    3743
+ 609702   m3     -2           2    undecided       0% 1000000       False    3776
+ 609702   m3     -2           4    undecided       0% 1000000       False    3641
+ 997229   m3     -7           0 proved empty     100%    2943       False       4
+ 997229   m3     -7           1    undecided       0% 1000000       False    3639
+ 997229   m3     -7           2    undecided       0% 1000000       False    3796
+ 997229   m3     -7           4    undecided       0% 1000000       False    3657
+1073763   n1      3           0 proved empty     100%    6107       False       7
+1073763   n1      3           1    undecided       0% 1000000       False    3648
+1073763   n1      3           2    undecided       0% 1000000       False    3695
+1073763   n1      3           4    undecided       0% 1000000       False    3688
+1289412   n2      2           0 proved empty     100%   30643       False      31
+1289412   n2      2           1    undecided       0% 1000000       False    3763
+1289412   n2      2           2    undecided       0% 1000000       False    3697
+1289412   n2      2           4    undecided       0% 1000000       False    3677
+
+Proved empty, by half width: +-0: 5 of 5, +-1: 0 of 5, +-2: 0 of 5, +-4: 0 of 5

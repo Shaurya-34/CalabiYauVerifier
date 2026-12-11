@@ -1,0 +1,12 @@
+Why (not pre-registered): the interval covers every real flux in it, not only
+integers. Search for a zero at a non-integer flux inside the same moduli box,
+flux within +-1:
+
+  row  574022: smallest |F| found 7.1e-03, no zero found (not a proof of none)
+  row  609702: smallest |F| found 4.3e-03, no zero found (not a proof of none)
+  row  997229: zero at m3 = -7 -0.005616, PROVED to exist: no interval proof can succeed here
+  row 1073763: smallest |F| found 3.9e-04, no zero found (not a proof of none)
+  row 1289412: smallest |F| found 9.5e-04, no zero found (not a proof of none)
+
+The proof as run also splits only the moduli, never the flux interval, so the
+spread it causes in F does not shrink however small the moduli boxes get.

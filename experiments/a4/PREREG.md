@@ -54,15 +54,17 @@ numbers for vacua inside the start box only (`|Re| <= 2`, `Im tau` in `[0.1, 2]`
 
 ## 4. Symmetry
 
-A vacuum of flux `f` is the same vacuum as its image under SL(2,Z) acting on
-`tau` and the flux together, including the overall sign of the flux; this
-contains the paper's Z4. Task 5 implemented Z4 only; the translation
-`tau -> tau + 1` is added here and checked numerically (V unchanged at random
-points) before use. The moduli Z do not change.
+The paper's Z4 (Eqs. 20-22), as implemented in Task 5:
+`(m, n) -> (-n, m)` or `(n, -m)` with `tau -> -1/tau`, and `(m, n) -> (-m, -n)`
+with `tau` unchanged. The moduli Z do not change. Each vacuum is brought to its
+orbit's representative frame (`verifier/dedup.py`); roots that coincide there
+count once.
 
-Each vacuum is brought to one frame: `tau` in the fundamental domain
-(`|Re tau| <= 1/2`, `|tau| >= 1`), then the flux sign that is lexicographically
-smaller. Roots that coincide in that frame count once.
+**Amended 2026-12-11, in Stage 2, before any pilot data.** The first version
+(commit `3f3f278`) also used the rest of SL(2,Z), adding `tau -> tau + 1` after a
+numerical check. The check failed: V changes, and no linear map of the six
+fluxes restores `D_iW` (best least-squares relative residual 0.066 over 40 random
+points). The six-flux family is closed under Z4 only.
 
 ## 5. Matching against the published list
 

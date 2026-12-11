@@ -1,0 +1,22 @@
+A4, Check A: polynomial structure
+=================================
+
+  Re D_tau W: polynomial yes, total degree 4, 47 monomials
+  Im D_tau W: polynomial yes, total degree 4, 49 monomials
+    denominator: 8*PI**3*taui
+  Re D_Z1 W: polynomial yes, total degree 6, 118 monomials
+  Im D_Z1 W: polynomial yes, total degree 6, 128 monomials
+    denominator: 4*(12*PI**3*Z1i**3 + 12*PI**3*Z1i**2*Z2i + 4*PI**3*Z1i*Z2i**2 + 135*ZETA)
+  Re D_Z2 W: polynomial yes, total degree 6, 78 monomials
+  Im D_Z2 W: polynomial yes, total degree 6, 87 monomials
+    denominator: 2*(12*PI**3*Z1i**3 + 12*PI**3*Z1i**2*Z2i + 4*PI**3*Z1i*Z2i**2 + 135*ZETA)
+
+ANSWER: YES. After clearing denominators, F_susy = 0 is 6 real polynomial equations
+in 6 variables (taur, taui, Z1r, Z1i, Z2r, Z2i), of degrees [4, 4, 6, 6, 6, 6].
+Fluxes enter linearly. Bezout bound (product of the degrees): 20,736;
+the true number of complex solutions is at most this and was not computed.
+
+So the exact-recall route is open in principle: a solver that finds all complex
+solutions, keeping the real ones in the region, would give the complete list.
+Solutions where a denominator vanishes must be discarded. pi and zeta(3) stay
+as floating coefficients. Checked numerically against the verifier at one point.

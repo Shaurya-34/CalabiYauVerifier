@@ -110,7 +110,10 @@ def _evaluate(name, x, fluxes, backend, bits=None):
             return [mp.mpc(v) for v in out]
     if backend == "arb":
         with flint.ctx.workprec(bits or ARB_BITS):
-            args = [flint.acb(_ball(v)) for v in x] + [flint.acb(int(v)) for v in fluxes]
+            args = [flint.acb(_ball(v)) for v in x]
+            # a flux is an integer, or a ball covering a range of values
+            args += [flint.acb(v) if isinstance(v, flint.arb) else flint.acb(int(v))
+                     for v in fluxes]
             out = f(
                 *args,
                 flint.acb(0, 1),
