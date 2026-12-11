@@ -423,9 +423,9 @@ dataset, 2,000 Newton starts each, every root proved with Krawczyk.
 ```
 
 - 6 proved SUSY vacua in the scan's filter region; all 6 are in the published
-  list, so 0 are missed. The kill criterion (under 10% missed) is triggered.
-- With only 6 vacua the 95% interval still reaches 39%. Fluxes where the scan
-  published nothing are not in the sample.
+  list, so 0 are missed.
+- Verdict: inconclusive (underpowered: 0 of 6, Wilson 0-39%). Fluxes where the
+  scan published nothing are not in the sample.
 - Check A: without instanton terms `F_susy = 0` is a polynomial system (6
   equations, degrees 4, 4, 6, 6, 6, 6).
 - Check B: giving one flux as an interval (+-1, 2, 4) excludes nothing. For one

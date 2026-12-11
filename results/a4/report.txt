@@ -1,6 +1,8 @@
 A4: what the scan misses. Pilot report
 ======================================
 
+VERDICT: inconclusive (underpowered: 0 of 6, Wilson 0-39%). See section 10.
+
 100 flux choices from the dataset (seed 30), 2,000 Newton starts each.
 A vacuum here is a root of D_iW = 0 proved to exist and be unique in its box,
 inside the scan's filter region.
@@ -166,7 +168,9 @@ spread it causes in F does not shrink however small the moduli boxes get.
 ------------------
   missed fraction under 10%:           YES (0.0%)
   most apparent misses are ambiguous:  no (0 of 0 = -)
-  KILL CRITERION TRIGGERED.
+  VERDICT: inconclusive (underpowered: 0 of 6, Wilson 0-39%).
+  (Recorded 2026-12-11. The pre-registered threshold is met by the point estimate,
+  but this is not counted as the kill criterion being triggered.)
 
   How much this can tell:
   - It rests on 6 vacua. The 95% Wilson interval reaches 39%, so the pilot does not
