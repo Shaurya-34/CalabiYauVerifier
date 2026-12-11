@@ -409,6 +409,30 @@ On 2,000 uniformly drawn flux choices, 10 have an accepted SUSY endpoint and
 none a loophole endpoint. Details, sizing and four problems found in the
 registered design: `results/exp1/pilot_report.txt`.
 
+## A4: what does the scan miss?
+
+Pre-registered in `experiments/a4/PREREG.md`. On 100 flux choices from the
+dataset, 2,000 Newton starts each, every root proved with Krawczyk.
+
+```powershell
+.venv\Scripts\python.exe -m experiments.a4.check_a
+.venv\Scripts\python.exe -m experiments.a4.check_b       # about 2 hours
+.venv\Scripts\python.exe -m experiments.a4.check_b_zero
+.venv\Scripts\python.exe -m experiments.a4.pilot search  # about 5 minutes
+.venv\Scripts\python.exe -m experiments.a4.pilot report
+```
+
+- 6 proved SUSY vacua in the scan's filter region; all 6 are in the published
+  list, so 0 are missed. The kill criterion (under 10% missed) is triggered.
+- With only 6 vacua the 95% interval still reaches 39%. Fluxes where the scan
+  published nothing are not in the sample.
+- Check A: without instanton terms `F_susy = 0` is a polynomial system (6
+  equations, degrees 4, 4, 6, 6, 6, 6).
+- Check B: giving one flux as an interval (+-1, 2, 4) excludes nothing. For one
+  row a zero at a non-integer flux is proved, so no such proof can succeed there.
+
+Details: `results/a4/report.txt`.
+
 ## Assumptions and caveats
 
 - The two entries of `DZW` are `(D_Z1 W, D_Z2 W)`, in that order.

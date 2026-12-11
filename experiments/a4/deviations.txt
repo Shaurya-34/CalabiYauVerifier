@@ -1,0 +1,14 @@
+11. Deviations from PREREG.md
+-----------------------------
+  1. Symmetry is Z4 only. The first version of PREREG.md (commit 3f3f278) also
+     planned the rest of SL(2,Z); the request spoke of "the Z4 and SL(2,Z) maps
+     already implemented (Task 5)", and Task 5 had implemented Z4 only. The
+     numerical check showed that tau -> tau + 1 changes V and that no linear map
+     of the six fluxes restores it, so the six-flux family is closed under Z4
+     only. PREREG.md was amended in Stage 2, before any pilot data, and says so.
+
+Added, not pre-registered, for information only (they change no count):
+  - how many missed vacua round to the same 2 significant digits as a listed row;
+  - how many vacua were hit by exactly one of the 2,000 starts;
+  - the Check B follow-up: a search for, and proof of, a zero at a non-integer
+    flux (experiments/a4/check_b_zero.py).

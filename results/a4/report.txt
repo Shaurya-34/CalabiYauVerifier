@@ -1,0 +1,192 @@
+A4: what the scan misses. Pilot report
+======================================
+
+100 flux choices from the dataset (seed 30), 2,000 Newton starts each.
+A vacuum here is a root of D_iW = 0 proved to exist and be unique in its box,
+inside the scan's filter region.
+
+1. Missed fraction
+------------------
+  all vacua in the scan's filter region: 0 missed of 6 proved vacua = 0.0%
+      95% Wilson            [0.0%, 39.0%]
+      95% bootstrap (flux)  [0.0%, 0.0%]
+  restricted to the start box: 0 missed of 1 proved vacua = 0.0%
+      95% Wilson            [0.0%, 79.3%]
+      95% bootstrap (flux)  [0.0%, 0.0%]
+
+  apparent misses (not listed under the same flux): 0 of 6 = 0.0%
+  matching at 1e-2 instead (no SUSY row of the orbit within 1e-2): 0 of 6 = 0.0%
+
+2. Rule-outs, applied in this order
+-----------------------------------
+  proved vacua                                           6
+  listed (same flux, D_K <= 1e-3)                        6
+  apparent misses                                        0
+    symmetry image of a listed row                       0
+    fails the Hessian cut                                0
+    ambiguous                                            0
+      a SUSY row at 1e-3 < D_K <= 1e-2                   0
+      a non-SUSY row within 1e-2                         0
+      an unpolished SUSY row within 0.1                  0
+      (a vacuum can be in more than one of these three)
+    missed                                               0
+
+  No vacuum is missed, so there is nothing to rule out further and
+  miss_examples.csv has only its header line.
+
+3. Misses per flux choice
+-------------------------
+  missed vacua : flux choices
+             0 : 100
+  flux choices with at least one proved vacuum: 6; with at least one miss: 0
+
+4. Saturation
+-------------
+  vacua first found by starts 1,501-2,000: 0 of 6 = 0.0%
+  flux choices with at least one such: 0
+  (not pre-registered) vacua hit by exactly one start of 2,000: 0
+  Rule: more than 5% means lower bound.
+  VERDICT: below the threshold. The counts are not flagged as lower bounds, but multistart
+  never proves completeness.
+
+5. Check on the search: published vacua at these fluxes
+-------------------------------------------------------
+  published SUSY rows in these Z4 orbits: 6; distinct after merging: 6
+  (Task 5's own table for the same orbits: 6)
+  found by the search as a proved vacuum: 6 of 6 = 100.0%
+  not found: 0
+    matched only by a proved root outside the region: 0
+    of the others, never polished: 0
+    of the others, point below the cut Im Z >= 1: 0
+    polished, in the region, and still not found: 0
+
+6. Net count on the sampled fluxes (with Task 5's merging)
+----------------------------------------------------------
+                                      total   per flux
+  published SUSY rows                      6       0.06
+  distinct published (after Task 5)        6       0.06
+  missed vacua                             0       0.00
+  distinct published + missed              6       0.06
+
+  Flux by flux (the 6 with anything; all 100 in per_flux.csv):
+
+ flux  rows  distinct  proved  listed  ambiguous  missed  distinct+missed
+    1     1         1       1       1          0       0                1
+   11     1         1       1       1          0       0                1
+   36     1         1       1       1          0       0                1
+   56     1         1       1       1          0       0                1
+   68     1         1       1       1          0       0                1
+   92     1         1       1       1          0       0                1
+
+7. Roots
+--------
+  Newton runs: 200,000; converged 1,053, left region 198,084, diverged 845,
+  singular 0, out of steps 18
+  distinct roots: 53; proved 53; not proved 0 (not counted)
+  proved but outside the region: 47
+  two proved roots that are one vacuum by Z4: 0
+  proof box of a root: point_50_digits +- proof_radius * max(1, |coordinate|)
+
+8. Run time
+-----------
+  whole search: 4.7 min on 8 workers
+  CPU time per flux: median 20 s, mean 22 s, max 107 s  (each flux: per_flux.csv)
+
+9. Stage 2 checks
+-----------------
+
+A4, Check A: polynomial structure
+=================================
+
+  Re D_tau W: polynomial yes, total degree 4, 47 monomials
+  Im D_tau W: polynomial yes, total degree 4, 49 monomials
+    denominator: 8*PI**3*taui
+  Re D_Z1 W: polynomial yes, total degree 6, 118 monomials
+  Im D_Z1 W: polynomial yes, total degree 6, 128 monomials
+    denominator: 4*(12*PI**3*Z1i**3 + 12*PI**3*Z1i**2*Z2i + 4*PI**3*Z1i*Z2i**2 + 135*ZETA)
+  Re D_Z2 W: polynomial yes, total degree 6, 78 monomials
+  Im D_Z2 W: polynomial yes, total degree 6, 87 monomials
+    denominator: 2*(12*PI**3*Z1i**3 + 12*PI**3*Z1i**2*Z2i + 4*PI**3*Z1i*Z2i**2 + 135*ZETA)
+
+ANSWER: YES. After clearing denominators, F_susy = 0 is 6 real polynomial equations
+in 6 variables (taur, taui, Z1r, Z1i, Z2r, Z2i), of degrees [4, 4, 6, 6, 6, 6].
+Fluxes enter linearly. Bezout bound (product of the degrees): 20,736;
+the true number of complex solutions is at most this and was not computed.
+
+So the exact-recall route is open in principle: a solver that finds all complex
+solutions, keeping the real ones in the region, would give the complete list.
+Solutions where a denominator vanishes must be discarded. pi and zeta(3) stay
+as floating coefficients. Checked numerically against the verifier at one point.
+
+A4, Check B: one exclusion proof for a block of fluxes
+======================================================
+
+Moduli box: relative radius 1e-2 around the stored point (milestone 3), depth
+28, at most 1,000,000 boxes. One flux component per row (seed 33)
+replaced by value +- half_width. Width 0 is the milestone 3 case.
+
+    row flux  value  half_width       result excluded   boxes  zero_found seconds
+ 574022   n3      1           0 proved empty     100%   10335       False      12
+ 574022   n3      1           1    undecided       0% 1000000       False    3719
+ 574022   n3      1           2    undecided       0% 1000000       False    3727
+ 574022   n3      1           4    undecided       0% 1000000       False    3677
+ 609702   m3     -2           0 proved empty     100%   21345       False      23
+ 609702   m3     -2           1    undecided       0% 1000000       False    3743
+ 609702   m3     -2           2    undecided       0% 1000000       False    3776
+ 609702   m3     -2           4    undecided       0% 1000000       False    3641
+ 997229   m3     -7           0 proved empty     100%    2943       False       4
+ 997229   m3     -7           1    undecided       0% 1000000       False    3639
+ 997229   m3     -7           2    undecided       0% 1000000       False    3796
+ 997229   m3     -7           4    undecided       0% 1000000       False    3657
+1073763   n1      3           0 proved empty     100%    6107       False       7
+1073763   n1      3           1    undecided       0% 1000000       False    3648
+1073763   n1      3           2    undecided       0% 1000000       False    3695
+1073763   n1      3           4    undecided       0% 1000000       False    3688
+1289412   n2      2           0 proved empty     100%   30643       False      31
+1289412   n2      2           1    undecided       0% 1000000       False    3763
+1289412   n2      2           2    undecided       0% 1000000       False    3697
+1289412   n2      2           4    undecided       0% 1000000       False    3677
+
+Proved empty, by half width: +-0: 5 of 5, +-1: 0 of 5, +-2: 0 of 5, +-4: 0 of 5
+
+Why (not pre-registered): the interval covers every real flux in it, not only
+integers. Search for a zero at a non-integer flux inside the same moduli box,
+flux within +-1:
+
+  row  574022: smallest |F| found 7.1e-03, no zero found (not a proof of none)
+  row  609702: smallest |F| found 4.3e-03, no zero found (not a proof of none)
+  row  997229: zero at m3 = -7 -0.005616, PROVED to exist: no interval proof can succeed here
+  row 1073763: smallest |F| found 3.9e-04, no zero found (not a proof of none)
+  row 1289412: smallest |F| found 9.5e-04, no zero found (not a proof of none)
+
+The proof as run also splits only the moduli, never the flux interval, so the
+spread it causes in F does not shrink however small the moduli boxes get.
+
+10. Kill criterion
+------------------
+  missed fraction under 10%:           YES (0.0%)
+  most apparent misses are ambiguous:  no (0 of 0 = -)
+  KILL CRITERION TRIGGERED.
+
+  How much this can tell:
+  - It rests on 6 vacua. The 95% Wilson interval reaches 39%, so the pilot does not
+    show that the true fraction is under 10%. With no misses, that needs at
+    least 35 vacua, about 600 flux choices at this rate.
+  - The sample holds only fluxes with at least one published solution (about
+    4% of the flux orbits scanned). A vacuum at a flux where the scan reported
+    nothing at all cannot show up here.
+
+11. Deviations from PREREG.md
+-----------------------------
+  1. Symmetry is Z4 only. The first version of PREREG.md (commit 3f3f278) also
+     planned the rest of SL(2,Z); the request spoke of "the Z4 and SL(2,Z) maps
+     already implemented (Task 5)", and Task 5 had implemented Z4 only. The
+     numerical check showed that tau -> tau + 1 changes V and that no linear map
+     of the six fluxes restores it, so the six-flux family is closed under Z4
+     only. PREREG.md was amended in Stage 2, before any pilot data, and says so.
+
+Added, not pre-registered, for information only (they change no count):
+  - how many missed vacua round to the same 2 significant digits as a listed row;
+  - how many vacua were hit by exactly one of the 2,000 starts;
+  - the Check B follow-up: a search for, and proof of, a zero at a non-integer
+    flux (experiments/a4/check_b_zero.py).
