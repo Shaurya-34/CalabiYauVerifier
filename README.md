@@ -392,9 +392,23 @@ repository has no code for this step, so `verifier/dedup.py` rebuilds it from
 Section 4.1; the representative flux, the common frame for `tau` and the greedy
 grouping order are assumptions. The rebuild is **not exact**: on the stored
 points it still merges 19,906 of 1,296,633 rows. The pair count jumps exactly at
-1e-3, so the metric and limit match; the likely cause is that rows kept from
-neighbouring groups can be closer than the limit. Details:
+1e-3, so the metric and limit match. The cause is not identified: a post-hoc
+check (below) finds that grouping order does not explain it. Details:
 `results/task5_summary.txt`.
+
+Post-hoc check of that gap on the SUSY rows (not pre-registered), in
+`results/a4v2/dedup_gap.txt`:
+
+```powershell
+.venv\Scripts\python.exe -m experiments.a4v2.dedup_gap
+```
+
+- 200 of the 16,982 merges, polished and proved with Krawczyk: all 200 are one
+  root (95% Wilson 98.1% to 100%).
+- 88% of the merges join rows of one flux, and in 81% neither row has another
+  neighbour within 1e-3.
+- Net overcount of the published 127,241: 34.1% if these are duplicates, 20.8%
+  if only the paper's rule counts.
 
 ## Experiment 1: do stronger optimisers game the V test?
 

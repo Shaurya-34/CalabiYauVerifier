@@ -1,0 +1,66 @@
+A4 version 2: POST-HOC check of the dedup gap (NOT pre-registered)
+==================================================================
+
+The rebuilt rule merges 16,982 SUSY rows (stored points) that the paper kept.
+Random sample of 200 of these merges (seed 50); each row polished in
+50 digits and proved with Krawczyk in the orbit's representative frame.
+[assumption] a merge is (removed row, the row its group keeps).
+
+1. POST-HOC: one root or two?
+-----------------------------
+  same       200 of 200 = 100.0%  (95% Wilson 98.1% to 100.0%)
+  different  0 of 200 = 0.0%  (95% Wilson 0.0% to 1.9%)
+  undecided  0 of 200 = 0.0%  (95% Wilson 0.0% to 1.9%)
+
+  by flux relation:
+           same  different  undecided
+same flux   179          0          0
+negated       1          0          0
+rotated      20          0          0
+
+  D_K between the two proved roots (in double precision): median 0, largest 0
+
+2. POST-HOC: net overcount, 1 - distinct / 127,241
+--------------------------------------------------
+  distinct = net count of A4 v2 (83,789, which counts each gap pair once)
+             + (share of gap pairs that are not duplicates) x 16,982
+
+  (i)  'same' merges are real duplicates:
+         34.1%  (95% interval 30.6% to 35.8%)
+       undecided pairs counted as duplicates too:
+         34.1%  (95% interval 30.6% to 35.8%)
+  (ii) only the paper's rule counts (no gap merge is a duplicate):
+         20.8%  (95% interval 17.5% to 22.4%)
+  The interval of (i) pairs the ends of the Wilson interval of the share with
+  those of the net count. The net count is a lower bound (A4 v2), so each
+  overcount is an upper bound. The earlier 24.0% is 1 - 83,789 / 110,259:
+  the same gap merges left out of the baseline instead.
+
+3. POST-HOC: what the paper's rule does differently
+---------------------------------------------------
+  All 16,982 merges, by stored D_K and flux relation:
+
+              same flux  negated  rotated  total
+D_K stored                                      
+< 1e-4                2        0        0      2
+1e-4 to 3e-4        358        0       14    372
+3e-4 to 6e-4       3945       27      355   4327
+6e-4 to 1e-3      10716      181     1384  12281
+total             15021      208     1753  16982
+
+  The 200 sampled:
+
+              same flux  negated  rotated  total
+D_K stored                                      
+< 1e-4                0        0        0      0
+1e-4 to 3e-4          1        0        0      1
+3e-4 to 6e-4         42        0        5     47
+6e-4 to 1e-3        136        1       15    152
+total               179        1       20    200
+
+  Isolated pairs (neither row has another row of the dataset within 1e-3):
+    13,666 of 16,982 = 80.5%
+  If their distance and comparisons are like ours, any grouping that leaves no
+  two mergeable groups apart must merge an isolated pair, so grouping order
+  does not explain these. Most merges join rows of one flux, so the Z4 step
+  does not explain them either. The cause is not identified.
