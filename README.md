@@ -433,6 +433,25 @@ dataset, 2,000 Newton starts each, every root proved with Krawczyk.
 
 Details: `results/a4/report.txt`.
 
+## A4 version 2: vacua where the scan published nothing
+
+Pre-registered in `experiments/a4v2/PREREG.md`. 50,000 flux tuples, uniform
+over the scan's 30,770,178, with 300 Newton starts each.
+
+```powershell
+.venv\Scripts\python.exe -m experiments.a4v2.run search  # about 10 hours, resumable
+.venv\Scripts\python.exe -m experiments.a4v2.run report
+```
+
+- 147 proved SUSY vacua; 7 are missed, 5 of them at fluxes with no published
+  SUSY row.
+- Implied misses dataset-wide: 4,000 (95% interval 1,938 to 8,257). Net count
+  83,789.
+- Lower bound: the search found only 88.6% of the published vacua at these
+  fluxes.
+
+Details: `results/a4v2/report.txt`.
+
 ## Assumptions and caveats
 
 - The two entries of `DZW` are `(D_Z1 W, D_Z2 W)`, in that order.

@@ -1,0 +1,87 @@
+A4 version 2: vacua at fluxes where the scan published nothing
+==============================================================
+
+VERDICT: corrected net count 83,789 distinct SUSY vacua (95% interval 81,727 to 88,046), a LOWER BOUND.
+
+1. Sample
+---------
+  50,000 tuples, uniform over the scan's 30,770,178 (seed 40); 300 starts each (seed 41)
+  with a published SUSY row under the tuple itself: 137
+  with a published SUSY row anywhere in its Z4 orbit: 160
+  with any published row in its orbit (SUSY or not): 2436
+  empty (no published SUSY row in the orbit): 49,840
+
+2. Proved vacua
+---------------
+  147 proved SUSY vacua in the scan's filter region, at 144 of the fluxes
+
+                   empty fluxes  fluxes with rows
+status                                           
+listed                        0               125
+symmetry image                0                15
+fails Hessian cut             0                 0
+ambiguous                     0                 0
+missed                        5                 2
+
+3. Outcomes (a) and (b)
+-----------------------
+  (a) missed at empty fluxes, as a fraction of all proved vacua:
+      5 of 147 = 3.4%  (95% Wilson 1.5% to 7.7%)
+      ambiguous at empty fluxes: 0
+  (b) missed at fluxes with published rows, as a fraction of the vacua there:
+      2 of 142 = 1.4%  (95% Wilson 0.4% to 5.0%)
+
+4. (c) Implied number of missed SUSY vacua, dataset-wide
+--------------------------------------------------------
+  counted once per Z4 orbit (pre-registered):  4,000  (95% interval 1,938 to 8,257)
+  per tuple, unweighted:                       4,308  (95% interval 2,087 to 8,892)
+  with ambiguous vacua counted as misses:      4,000  (95% interval 1,938 to 8,257)
+  threshold for 'material': 3,989 (5% of 79,789)
+
+5. (d) Net count of distinct SUSY vacua
+---------------------------------------
+  published rows                      127,241
+  deduplicated (Task 5)                79,789
+  plus estimated misses                 4,000   (95% interval 1,938 to 8,257)
+  net count                            83,789   (95% interval 81,727 to 88,046)
+
+6. Check against the published list
+-----------------------------------
+  published vacua at the sampled fluxes (after Task 5's merging): 162
+  scaled the same way as (c): 79,695  (should be near 79,789)
+  found by the 300 starts, of those polished and inside the region: 140 of 158 = 88.6%  (95% Wilson 82.7% to 92.7%)
+
+7. Saturation
+-------------
+  start at which each proved vacuum was first found (all in roots.parquet):
+    starts   1- 50: 119
+    starts  51-100: 12
+    starts 101-150: 4
+    starts 151-200: 7
+    starts 201-225: 2
+    starts 226-300: 3
+  first found in starts 226-300: 3 of 147 = 2.0%   (flag above 5%)
+  search recall of published vacua: 88.6%   (flag below 95%)
+  VERDICT: counts of vacua and misses are LOWER BOUNDS.
+
+8. Roots and run time
+---------------------
+  Newton runs 15,000,000; converged 396,204, left region 14,553,549, diverged 49,071,
+  singular 0, out of steps 1,176
+  distinct roots 45,502; proved 45,502; proved but outside the region 45,355
+  not proved, so not counted: 0 roots at 0 fluxes
+  run time 13.2 h on 8 workers; CPU per flux: median 4.7 s, max 10218 s
+
+9. Verdict
+----------
+  95% upper bound of (c): 8,257, NOT below the threshold 3,989.
+  corrected net count 83,789 distinct SUSY vacua (95% interval 81,727 to 88,046), a LOWER BOUND.
+
+10. Deviations from PREREG.md
+-----------------------------
+  none
+
+  Notes, not deviations: the search was interrupted and resumed from completed
+  batches (same seeds; an unfinished batch was recomputed). Times in section 8
+  are wall-clock and include the machine sleeping: the 16 fluxes over 300 s are
+  all in batches 13 and 25 (numbered from 0).
