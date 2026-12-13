@@ -1,0 +1,64 @@
+A4 version 2: POST-HOC checks (NOT pre-registered)
+==================================================
+
+Everything in this file was chosen after seeing the Stage 2 results. The
+pre-registered results are in report.txt and are unchanged.
+
+1. POST-HOC: the misses checked again
+--------------------------------------
+  (a) no published row within D_K 1e-3 of any of the four Z4 images
+      (stored or polished point, SUSY or not)
+  (b) tadpole (sum of squares) <= 276, Im Z1 and Im Z2 >= 1, V < 10^-4.5
+  (c) does not join a published SUSY row of its orbit under the Task 5 rule
+
+           flux    where  tadpole nearest_D_K    a    b    c  survives
+ 1,4,-2,2,8,-12 has rows      233      0.8462 True True True      True
+15,-5,-3,1,-1,0    empty      261      no row True True True      True
+  1,1,-4,7,-3,5    empty      101     0.07509 True True True      True
+   13,5,2,1,0,0    empty      199     0.01061 True True True      True
+ 0,1,-3,10,-2,4 has rows      130     0.07322 True True True      True
+ 11,-1,3,6,-2,6    empty      207      no row True True True      True
+ 12,-3,2,4,-2,3    empty      186      no row True True True      True
+
+  misses that survive: 7 of 7
+  published SUSY rows at the same flux: [2, 0, 0, 0, 4, 0, 0]
+
+  Extra, changes no count: Newton started at the nearest published row
+  reaches the missed vacuum for 3 of the 4 misses that have such a row.
+  In 3 of these the row is published as non-SUSY (V above the cut): the scan
+  probably got close and stopped early. They are still not in the SUSY list.
+
+  POST-HOC recomputation with the survivors:
+  (a) missed at empty fluxes: 5 of 147 = 3.4%  (95% Wilson 1.5% to 7.7%) of all proved vacua
+  (b) missed at fluxes with rows: 2 of 142 = 1.4%  (95% Wilson 0.4% to 5.0%)
+  (c) implied misses, dataset-wide: 4,000  (95% interval 1,938 to 8,257)
+  (d) published 127,241 -> deduplicated 79,789 -> net 83,789  (95% interval 81,727 to 88,046)
+  verdict: corrected net count 83,789 distinct SUSY vacua (95% interval 81,727 to 88,046), a LOWER BOUND.
+  (95% upper bound of (c) 8,257, threshold 3,989)
+
+2. POST-HOC: capture-recapture (Lincoln-Petersen, Chapman)
+----------------------------------------------------------
+  published n1 = 158, ours n2 = 147, overlap m = 140
+  vacua at the sampled fluxes: 165.9  (95% interval 165.0 to 167.9)
+  not in the published list:   7.9  (7.0 to 9.9); observed: 7
+  dataset-wide, scaled from (c): 4,511 (4,000 to 5,659), net count 84,300
+  The interval covers only the search's incompleteness, not the sampling of
+  fluxes, which (c)'s interval covers and which is much wider.
+  It assumes the two searches find vacua independently. They probably do not:
+  both are multistart searches, so both favour vacua with large basins. That
+  inflates the overlap, so this likely UNDERESTIMATES.
+
+3. POST-HOC: net overcount, 1 - corrected / 110,259
+---------------------------------------------------
+  24.0%  (95% interval 20.1% to 25.9%)
+  The corrected count is a lower bound, so this overcount is an upper bound.
+  With the capture-recapture figure: 23.5%
+
+  Note on the dedup gap. Applying the paper's rule again to its 1,296,633 rows
+  keeps 1,276,727, so our rebuild merges 19,906 rows that the paper kept
+  (on the SUSY rows alone: 127,241 - 110,259 = 16,982). Their code for this
+  step is not published and the cause is not confirmed. 110,259 is the baseline
+  because it applies one rule to stored and polished points. Against the
+  published 127,241 the figure would be 34.1%  (95% interval 30.8% to 35.8%),
+  which includes that unexplained part. After polishing, the grouping choice
+  does not matter: single linkage also gives 79,789.

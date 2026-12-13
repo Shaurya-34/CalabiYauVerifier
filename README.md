@@ -452,6 +452,17 @@ over the scan's 30,770,178, with 300 Newton starts each.
 
 Details: `results/a4v2/report.txt`.
 
+Post-hoc checks (not pre-registered), in `results/a4v2/posthoc.txt`:
+
+```powershell
+.venv\Scripts\python.exe -m experiments.a4v2.posthoc
+```
+
+- All 7 misses survive the rechecks. For 3, the scan published a row above the
+  `V` cut from which Newton reaches the vacuum.
+- Capture-recapture (likely an underestimate): 4,511 missed vacua.
+- Net overcount `1 - 83,789 / 110,259` = 24.0% (20.1% to 25.9%), an upper bound.
+
 ## Assumptions and caveats
 
 - The two entries of `DZW` are `(D_Z1 W, D_Z2 W)`, in that order.
