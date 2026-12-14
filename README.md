@@ -1,7 +1,64 @@
 # Flux vacua verifier
 
 Audits the Type IIB flux vacua dataset published at
-<https://github.com/Hamada-Yuta/FluxVacuaSearch>.
+<https://github.com/Hamada-Yuta/FluxVacuaSearch> (Hamada, Uematsu and Yamazaki,
+[arXiv:2610.30273](https://arxiv.org/abs/2610.30273)). This is an independent
+check, not affiliated with the authors.
+
+## Results
+
+The dataset has 1,296,633 solutions, of which 127,241 meet the paper's numerical
+supersymmetry (SUSY) criterion `V < 10^-4.5`.
+
+**Many SUSY rows are the same vacuum.**
+
+| count | SUSY vacua |
+|---|---|
+| published | 127,241 |
+| the paper's duplicate rule, rebuilt, on the stored points | 110,259 |
+| the same rule after polishing every point | 79,789 |
+| plus the estimated missed vacua | 83,789 (95% interval 81,727 to 88,046) |
+
+- Net overcount of the published figure: 34.1% (30.6% to 35.8%). It is at most
+  this, because the missed count is a lower bound. If only the merges the paper's
+  own rule would make are counted, it is 20.8%.
+- 79,789 comes from float64 polishing and the paper's distance cutoff
+  (`D_K <= 1e-3`). The vacua in it are **not** all proved one by one. Sampled
+  merges were: 1,387 of 1,387 after polishing and 200 of 200 extra merges on the
+  stored points are one root (Krawczyk).
+
+**Some vacua are missing.** On 50,000 random flux choices, 7 of 147 proved SUSY
+vacua are not in the published SUSY list, which implies about 4,000 missed
+dataset-wide (95% interval 1,938 to 8,257).
+
+**Most sampled rows are real, but often not exactly where stored.** 1,000 random
+SUSY rows, judged with the paper's distance:
+
+| verdict | rows |
+|---|---|
+| root proved within `D_K <= 1e-3` of the stored point | 759 |
+| root proved, farther away | 230 |
+| no root within that distance (proved) | 5 |
+| root outside the scan's region | 5 |
+| runaway (a numerical label, not a proof) | 1 |
+
+A second implementation re-proved 20 verdicts (made with a 1% relative tolerance)
+and agreed on all 20.
+
+**Effect on the paper's analysis.**
+
+- A one-Newton-step screen flags 2.6% of SUSY rows. 199 of 200 flagged rows are
+  not confirmed, but it also misses a quarter of the rows it passes.
+- Without the flagged rows, the largest `Im tau` in the paper's summary table
+  drops from 1,720 to 179.
+- Their classifier is about as good: 92.9% of its top 5% is SUSY with the
+  original labels and 92.5% with screened labels (86.5% with a stricter screen).
+
+**Limits.** One manifold and its two-modulus symmetric sector; no instanton
+corrections, as in the scan. A proof here is about the model's equations. The
+duplicate rule had to be rebuilt from the paper's text and does not reproduce it
+exactly. Each number is detailed, with its assumptions, in the sections below
+and in `results/`.
 
 ## Rerun everything (PowerShell, from the repository root)
 
